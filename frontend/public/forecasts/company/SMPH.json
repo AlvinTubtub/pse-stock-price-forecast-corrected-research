@@ -2,10 +2,10 @@
   "symbol": "SMPH",
   "name": "SM Prime Holdings, Inc.",
   "sector": "Property",
-  "previousClose": 16.9,
+  "previousClose": 16.1,
   "predictedClose": 18.23,
-  "pesoChange": 1.33,
-  "pctChange": 7.87,
+  "pesoChange": 2.13,
+  "pctChange": 13.23,
   "direction": "bullish",
   "model": "Lag-Informed Regression",
   "confidence": 95.6,
@@ -13619,6 +13619,14 @@
       "low": 16.4,
       "close": 16.9,
       "volume": 44928438
+    },
+    {
+      "date": "2026-12-04",
+      "open": 16.9,
+      "high": 17.0,
+      "low": 16.1,
+      "close": 16.1,
+      "volume": 123534566
     }
   ],
   "backtestDates": [

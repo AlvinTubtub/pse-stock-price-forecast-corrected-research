@@ -2,10 +2,10 @@
   "symbol": "MEG",
   "name": "Megaworld Corporation",
   "sector": "Property",
-  "previousClose": 1.96,
+  "previousClose": 1.93,
   "predictedClose": 2.26,
-  "pesoChange": 0.3,
-  "pctChange": 15.31,
+  "pesoChange": 0.33,
+  "pctChange": 17.1,
   "direction": "bullish",
   "model": "Lag-Informed Regression",
   "confidence": 92.2,
@@ -13619,6 +13619,14 @@
       "low": 1.96,
       "close": 1.96,
       "volume": 56213590
+    },
+    {
+      "date": "2026-12-04",
+      "open": 1.99,
+      "high": 1.99,
+      "low": 1.92,
+      "close": 1.93,
+      "volume": 60516630
     }
   ],
   "backtestDates": [
