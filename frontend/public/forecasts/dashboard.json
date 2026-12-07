@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-04T16:02:55.814090+08:00",
+  "generatedAt": "2026-12-07T17:33:03.339656+08:00",
   "forecastDate": "2026-09-08",
-  "lastRunAt": "2026-12-04T08:02:17+00:00",
+  "lastRunAt": "2026-12-07T09:32:18+00:00",
   "status": "ok",
   "totalCompanies": 15,
   "missingCompanies": [],
@@ -28,17 +28,17 @@
     }
   ],
   "marketSummary": {
-    "gainers": 15,
-    "losers": 0,
+    "gainers": 14,
+    "losers": 1,
     "unchanged": 0
   },
   "topGainer": {
     "symbol": "SCC",
     "name": "Semirara Mining and Power Corp.",
     "sector": "Mining and Oil",
-    "latestClose": 9.74,
+    "latestClose": 9.3,
     "predictedClose": 17.7,
-    "pctChange": 81.72,
+    "pctChange": 90.32,
     "direction": "bullish",
     "bestModel": "ARIMA",
     "confidence": 97.1,
@@ -48,10 +48,10 @@
     "symbol": "PGOLD",
     "name": "Puregold Price Club, Inc.",
     "sector": "Services",
-    "latestClose": 39.15,
+    "latestClose": 41.0,
     "predictedClose": 40.18,
-    "pctChange": 2.63,
-    "direction": "bullish",
+    "pctChange": -2.0,
+    "direction": "bearish",
     "bestModel": "ARIMA",
     "confidence": 89.8,
     "forecastDate": "2026-09-08"
