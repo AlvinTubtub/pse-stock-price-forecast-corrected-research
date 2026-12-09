@@ -2,10 +2,10 @@
   "symbol": "SECB",
   "name": "Security Bank Corporation",
   "sector": "Financials",
-  "previousClose": 59.2,
+  "previousClose": 59.7,
   "predictedClose": 64.64,
-  "pesoChange": 5.44,
-  "pctChange": 9.19,
+  "pesoChange": 4.94,
+  "pctChange": 8.27,
   "direction": "bullish",
   "model": "ARIMA",
   "confidence": 89.9,
@@ -13635,6 +13635,14 @@
       "low": 58.95,
       "close": 59.2,
       "volume": 11920744
+    },
+    {
+      "date": "2026-12-09",
+      "open": 59.2,
+      "high": 60.9,
+      "low": 58.95,
+      "close": 59.7,
+      "volume": 9343009
     }
   ],
   "backtestDates": [
