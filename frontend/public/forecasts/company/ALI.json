@@ -2,10 +2,10 @@
   "symbol": "ALI",
   "name": "Ayala Land, Inc.",
   "sector": "Property",
-  "previousClose": 12.9,
+  "previousClose": 13.28,
   "predictedClose": 15.08,
-  "pesoChange": 2.18,
-  "pctChange": 16.9,
+  "pesoChange": 1.8,
+  "pctChange": 13.55,
   "direction": "bullish",
   "model": "Lag-Informed Regression",
   "confidence": 98.6,
@@ -13643,6 +13643,14 @@
       "low": 12.66,
       "close": 12.9,
       "volume": 499946326
+    },
+    {
+      "date": "2026-12-10",
+      "open": 13.02,
+      "high": 13.34,
+      "low": 12.88,
+      "close": 13.28,
+      "volume": 57269942
     }
   ],
   "backtestDates": [

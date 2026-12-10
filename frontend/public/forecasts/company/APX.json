@@ -2,10 +2,10 @@
   "symbol": "APX",
   "name": "Apex Mining Co., Inc.",
   "sector": "Mining and Oil",
-  "previousClose": 16.5,
+  "previousClose": 16.52,
   "predictedClose": 17.39,
-  "pesoChange": 0.89,
-  "pctChange": 5.39,
+  "pesoChange": 0.87,
+  "pctChange": 5.27,
   "direction": "bullish",
   "model": "Lag-Informed Regression",
   "confidence": 96.3,
@@ -13643,6 +13643,14 @@
       "low": 16.36,
       "close": 16.5,
       "volume": 41018322
+    },
+    {
+      "date": "2026-12-10",
+      "open": 16.54,
+      "high": 16.58,
+      "low": 16.38,
+      "close": 16.52,
+      "volume": 15900074
     }
   ],
   "backtestDates": [
