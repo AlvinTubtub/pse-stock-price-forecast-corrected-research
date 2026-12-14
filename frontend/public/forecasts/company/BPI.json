@@ -2,10 +2,10 @@
   "symbol": "BPI",
   "name": "Bank of the Philippine Islands",
   "sector": "Financials",
-  "previousClose": 95.1,
+  "previousClose": 96.75,
   "predictedClose": 105.11,
-  "pesoChange": 10.01,
-  "pctChange": 10.53,
+  "pesoChange": 8.36,
+  "pctChange": 8.64,
   "direction": "bullish",
   "model": "ARIMA",
   "confidence": 93.8,
@@ -13659,6 +13659,14 @@
       "low": 95.1,
       "close": 95.1,
       "volume": 38877038
+    },
+    {
+      "date": "2026-12-14",
+      "open": 95.15,
+      "high": 96.75,
+      "low": 94.65,
+      "close": 96.75,
+      "volume": 59989022
     }
   ],
   "backtestDates": [
