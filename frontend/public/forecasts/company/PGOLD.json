@@ -2,10 +2,10 @@
   "symbol": "PGOLD",
   "name": "Puregold Price Club, Inc.",
   "sector": "Services",
-  "previousClose": 41.7,
+  "previousClose": 40.9,
   "predictedClose": 40.18,
-  "pesoChange": -1.52,
-  "pctChange": -3.65,
+  "pesoChange": -0.72,
+  "pctChange": -1.76,
   "direction": "bearish",
   "model": "ARIMA",
   "confidence": 89.8,
@@ -13683,6 +13683,14 @@
       "low": 41.05,
       "close": 41.7,
       "volume": 74975730
+    },
+    {
+      "date": "2026-12-17",
+      "open": 41.7,
+      "high": 41.7,
+      "low": 40.85,
+      "close": 40.9,
+      "volume": 55149190
     }
   ],
   "backtestDates": [

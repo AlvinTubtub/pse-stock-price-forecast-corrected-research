@@ -2,10 +2,10 @@
   "symbol": "ICT",
   "name": "Intl. Container Terminal Services",
   "sector": "Services",
-  "previousClose": 771.0,
+  "previousClose": 785.0,
   "predictedClose": 935.15,
-  "pesoChange": 164.15,
-  "pctChange": 21.29,
+  "pesoChange": 150.15,
+  "pctChange": 19.13,
   "direction": "bullish",
   "model": "LSTM",
   "confidence": 98.9,
@@ -13683,6 +13683,14 @@
       "low": 771.0,
       "close": 771.0,
       "volume": 1810041325
+    },
+    {
+      "date": "2026-12-17",
+      "open": 779.0,
+      "high": 785.0,
+      "low": 764.5,
+      "close": 785.0,
+      "volume": 6343292675
     }
   ],
   "backtestDates": [

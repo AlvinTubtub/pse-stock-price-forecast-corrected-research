@@ -6,7 +6,7 @@
   "approvalStatus": "approved",
   "promotionDate": "2026-09-08",
   "developmentOnly": false,
-  "generatedAt": "2026-12-16T16:02:21.202642+08:00",
+  "generatedAt": "2026-12-17T16:02:18.193651+08:00",
   "promotionBoundary": {
     "firstIssuedAt": "2026-09-07T20:53:45.931578+08:00",
     "firstTargetDate": "2026-09-08"
@@ -15,17 +15,17 @@
     "ALI": {
       "symbol": "ALI",
       "model": "Lag-Informed Regression",
-      "predictedClose": 13.34,
-      "previousClose": 13.36,
-      "dataAsOf": "2026-12-16",
-      "forecastFor": "2026-12-17",
-      "issuedAt": "2026-12-16T16:02:21.202642+08:00",
+      "predictedClose": 13.22,
+      "previousClose": 13.24,
+      "dataAsOf": "2026-12-17",
+      "forecastFor": "2026-12-18",
+      "issuedAt": "2026-12-17T16:02:18.193651+08:00",
       "actual": null,
       "error": null,
       "deploymentVersion": "RUN02_OPS_20260908_105811Z",
       "manifestSha256": "9f48dd4c5e2623e3debd8b434a967dbbe4729e26d3bc17374cbcdf3b33284b0a",
       "formalRunId": "FORMAL_CORRECTED_20260828_02",
-      "sourceDataSha256": "b295811815c5a4f9b886b0813c163f37e71388f985fc10ff7d7de4d0da7c881e",
+      "sourceDataSha256": "1c5dda28c94b1536b2ab376c03b4972f808ef611bf9676ebb14993ff2de695e4",
       "configuration": {
         "alpha": 0.1,
         "candidate_features": [
@@ -75,9 +75,9 @@
       "artifactSha256": "b47b9f54dffe7acb1f033058585061829be5638b76d26bca1af60e7e81981fc5",
       "coverage": "post_promotion_prospective",
       "comparisonForecasts": {
-        "Lag-Informed Regression": 13.34,
-        "ARIMA": 13.34,
-        "LSTM": 13.28
+        "Lag-Informed Regression": 13.22,
+        "ARIMA": 13.22,
+        "LSTM": 13.15
       },
       "comparisonApprovalId": "RUN02_COMPARISON_AUTH_20260910_01",
       "comparisonApprovalSha256": "68efbb548fc5bb38c0ccc547b71f5caab235d131f984fc89e7c731efb4547b3b",
@@ -96,17 +96,17 @@
     "APX": {
       "symbol": "APX",
       "model": "Lag-Informed Regression",
-      "predictedClose": 16.36,
-      "previousClose": 16.34,
-      "dataAsOf": "2026-12-16",
-      "forecastFor": "2026-12-17",
-      "issuedAt": "2026-12-16T16:02:21.202642+08:00",
+      "predictedClose": 15.96,
+      "previousClose": 15.94,
+      "dataAsOf": "2026-12-17",
+      "forecastFor": "2026-12-18",
+      "issuedAt": "2026-12-17T16:02:18.193651+08:00",
       "actual": null,
       "error": null,
       "deploymentVersion": "RUN02_OPS_20260908_105811Z",
       "manifestSha256": "9f48dd4c5e2623e3debd8b434a967dbbe4729e26d3bc17374cbcdf3b33284b0a",
       "formalRunId": "FORMAL_CORRECTED_20260828_02",
-      "sourceDataSha256": "14f7a71d88fd5610a329590be14953fc16df7b09e1d74d9606b304d0f0dab63a",
+      "sourceDataSha256": "2c82aa5289f7e286bd97875d20a6f56683efcfb3fd01b224c12e8088bb7de825",
       "configuration": {
         "alpha": 0.01,
         "candidate_features": [
@@ -162,9 +162,9 @@
       "artifactSha256": "3ca4ada9bc234518672391f6e2a740d0be0414c0b984e4f67d7d4f42050bd459",
       "coverage": "post_promotion_prospective",
       "comparisonForecasts": {
-        "Lag-Informed Regression": 16.36,
-        "ARIMA": 16.33,
-        "LSTM": 16.35
+        "Lag-Informed Regression": 15.96,
+        "ARIMA": 15.94,
+        "LSTM": 15.94
       },
       "comparisonApprovalId": "RUN02_COMPARISON_AUTH_20260910_01",
       "comparisonApprovalSha256": "68efbb548fc5bb38c0ccc547b71f5caab235d131f984fc89e7c731efb4547b3b",
@@ -183,17 +183,17 @@
     "BPI": {
       "symbol": "BPI",
       "model": "ARIMA",
-      "predictedClose": 97.54,
-      "previousClose": 97.5,
-      "dataAsOf": "2026-12-16",
-      "forecastFor": "2026-12-17",
-      "issuedAt": "2026-12-16T16:02:21.202642+08:00",
+      "predictedClose": 97.73,
+      "previousClose": 97.75,
+      "dataAsOf": "2026-12-17",
+      "forecastFor": "2026-12-18",
+      "issuedAt": "2026-12-17T16:02:18.193651+08:00",
       "actual": null,
       "error": null,
       "deploymentVersion": "RUN02_OPS_20260908_105811Z",
       "manifestSha256": "9f48dd4c5e2623e3debd8b434a967dbbe4729e26d3bc17374cbcdf3b33284b0a",
       "formalRunId": "FORMAL_CORRECTED_20260828_02",
-      "sourceDataSha256": "e70fcfa29804106104f63feb6309092e77abfc4c5a3652b1d4db0d0510c0673b",
+      "sourceDataSha256": "8814b83519eaa733686ec16c9ddfb07df5ed8279caace45d780b141203d8e088",
       "configuration": {
         "order": [
           1,
@@ -209,9 +209,9 @@
       "artifactSha256": "a40aee64054f431a981b8364b065183b24653e64f50243cd5a46c646cd363196",
       "coverage": "post_promotion_prospective",
       "comparisonForecasts": {
-        "Lag-Informed Regression": 97.67,
-        "ARIMA": 97.54,
-        "LSTM": 97.45
+        "Lag-Informed Regression": 97.75,
+        "ARIMA": 97.73,
+        "LSTM": 97.69
       },
       "comparisonApprovalId": "RUN02_COMPARISON_AUTH_20260910_01",
       "comparisonApprovalSha256": "68efbb548fc5bb38c0ccc547b71f5caab235d131f984fc89e7c731efb4547b3b",
@@ -230,17 +230,17 @@
     "GLO": {
       "symbol": "GLO",
       "model": "ARIMA",
-      "predictedClose": 1236.0,
-      "previousClose": 1236.0,
-      "dataAsOf": "2026-12-16",
-      "forecastFor": "2026-12-17",
-      "issuedAt": "2026-12-16T16:02:21.202642+08:00",
+      "predictedClose": 1192.0,
+      "previousClose": 1192.0,
+      "dataAsOf": "2026-12-17",
+      "forecastFor": "2026-12-18",
+      "issuedAt": "2026-12-17T16:02:18.193651+08:00",
       "actual": null,
       "error": null,
       "deploymentVersion": "RUN02_OPS_20260908_105811Z",
       "manifestSha256": "9f48dd4c5e2623e3debd8b434a967dbbe4729e26d3bc17374cbcdf3b33284b0a",
       "formalRunId": "FORMAL_CORRECTED_20260828_02",
-      "sourceDataSha256": "368c65f96376edfd9fe71527299d5904701698c9f1f1b449022474f8fe467d33",
+      "sourceDataSha256": "99affd73e9448462d021ad0c34e300824f804277064e271c342c0ea9567998d3",
       "configuration": {
         "order": [
           0,
@@ -256,9 +256,9 @@
       "artifactSha256": "f9a123b0eef5169a4271d8a1ac68e754fe440b8f099d7ccbbc4d4bd55c5d4d94",
       "coverage": "post_promotion_prospective",
       "comparisonForecasts": {
-        "Lag-Informed Regression": 1235.83,
-        "ARIMA": 1236.0,
-        "LSTM": 1236.67
+        "Lag-Informed Regression": 1191.83,
+        "ARIMA": 1192.0,
+        "LSTM": 1191.88
       },
       "comparisonApprovalId": "RUN02_COMPARISON_AUTH_20260910_01",
       "comparisonApprovalSha256": "68efbb548fc5bb38c0ccc547b71f5caab235d131f984fc89e7c731efb4547b3b",
@@ -277,17 +277,17 @@
     "ICT": {
       "symbol": "ICT",
       "model": "LSTM",
-      "predictedClose": 776.09,
-      "previousClose": 771.0,
-      "dataAsOf": "2026-12-16",
-      "forecastFor": "2026-12-17",
-      "issuedAt": "2026-12-16T16:02:21.202642+08:00",
+      "predictedClose": 784.89,
+      "previousClose": 785.0,
+      "dataAsOf": "2026-12-17",
+      "forecastFor": "2026-12-18",
+      "issuedAt": "2026-12-17T16:02:18.193651+08:00",
       "actual": null,
       "error": null,
       "deploymentVersion": "RUN02_OPS_20260908_105811Z",
       "manifestSha256": "9f48dd4c5e2623e3debd8b434a967dbbe4729e26d3bc17374cbcdf3b33284b0a",
       "formalRunId": "FORMAL_CORRECTED_20260828_02",
-      "sourceDataSha256": "706e195075d7a24539448afb8cbc815cc5fd4117c56b3cce267036ae8a86f483",
+      "sourceDataSha256": "0410ee620a9fe49d385c00723eb2953998c435cef71fb70c242cccdff89e11be",
       "configuration": {
         "lookback": 30,
         "hidden_size": 25,
@@ -304,9 +304,9 @@
       "artifactSha256": "14b4c3b77665ba0af753f0807f6128622dbdc7341de7c596e7fb20e2d4b6c10d",
       "coverage": "post_promotion_prospective",
       "comparisonForecasts": {
-        "Lag-Informed Regression": 771.91,
-        "ARIMA": 777.87,
-        "LSTM": 776.09
+        "Lag-Informed Regression": 784.59,
+        "ARIMA": 786.56,
+        "LSTM": 784.89
       },
       "comparisonApprovalId": "RUN02_COMPARISON_AUTH_20260910_01",
       "comparisonApprovalSha256": "68efbb548fc5bb38c0ccc547b71f5caab235d131f984fc89e7c731efb4547b3b",
@@ -325,17 +325,17 @@
     "JFC": {
       "symbol": "JFC",
       "model": "Lag-Informed Regression",
-      "predictedClose": 142.97,
-      "previousClose": 143.0,
-      "dataAsOf": "2026-12-16",
-      "forecastFor": "2026-12-17",
-      "issuedAt": "2026-12-16T16:02:21.202642+08:00",
+      "predictedClose": 141.97,
+      "previousClose": 142.0,
+      "dataAsOf": "2026-12-17",
+      "forecastFor": "2026-12-18",
+      "issuedAt": "2026-12-17T16:02:18.193651+08:00",
       "actual": null,
       "error": null,
       "deploymentVersion": "RUN02_OPS_20260908_105811Z",
       "manifestSha256": "9f48dd4c5e2623e3debd8b434a967dbbe4729e26d3bc17374cbcdf3b33284b0a",
       "formalRunId": "FORMAL_CORRECTED_20260828_02",
-      "sourceDataSha256": "6f896c91921b9bd890e40770ec482c5552da3e24db5794fea370294dd87f9f21",
+      "sourceDataSha256": "9662e33e3c63b63b0ee93baaea157311ce62d57fd2a962d44558ccad63c171dc",
       "configuration": {
         "alpha": 1.584893192461114,
         "candidate_features": [
@@ -391,9 +391,9 @@
       "artifactSha256": "298a8492fff526969096db846585f2ab7a1e6edcf5251ad2ca6d5da6509f43a7",
       "coverage": "post_promotion_prospective",
       "comparisonForecasts": {
-        "Lag-Informed Regression": 142.97,
-        "ARIMA": 143.41,
-        "LSTM": 142.55
+        "Lag-Informed Regression": 141.97,
+        "ARIMA": 142.42,
+        "LSTM": 141.57
       },
       "comparisonApprovalId": "RUN02_COMPARISON_AUTH_20260910_01",
       "comparisonApprovalSha256": "68efbb548fc5bb38c0ccc547b71f5caab235d131f984fc89e7c731efb4547b3b",
@@ -412,17 +412,17 @@
     "MBT": {
       "symbol": "MBT",
       "model": "ARIMA",
-      "predictedClose": 61.83,
-      "previousClose": 61.8,
-      "dataAsOf": "2026-12-16",
-      "forecastFor": "2026-12-17",
-      "issuedAt": "2026-12-16T16:02:21.202642+08:00",
+      "predictedClose": 61.14,
+      "previousClose": 61.0,
+      "dataAsOf": "2026-12-17",
+      "forecastFor": "2026-12-18",
+      "issuedAt": "2026-12-17T16:02:18.193651+08:00",
       "actual": null,
       "error": null,
       "deploymentVersion": "RUN02_OPS_20260908_105811Z",
       "manifestSha256": "9f48dd4c5e2623e3debd8b434a967dbbe4729e26d3bc17374cbcdf3b33284b0a",
       "formalRunId": "FORMAL_CORRECTED_20260828_02",
-      "sourceDataSha256": "deae75f274940766c7becc08657edc43efa0cd14839e88e32dde66d7a9a15c3d",
+      "sourceDataSha256": "773af0438a624faca8f3e154251c191f769647abfa16df42df00f8c806658828",
       "configuration": {
         "order": [
           2,
@@ -438,9 +438,9 @@
       "artifactSha256": "173d3496c62e676e489f2453c1e1d3ee5828c0e92b286538053dd4703ade3f7e",
       "coverage": "post_promotion_prospective",
       "comparisonForecasts": {
-        "Lag-Informed Regression": 61.84,
-        "ARIMA": 61.83,
-        "LSTM": 61.81
+        "Lag-Informed Regression": 61.12,
+        "ARIMA": 61.14,
+        "LSTM": 61.08
       },
       "comparisonApprovalId": "RUN02_COMPARISON_AUTH_20260910_01",
       "comparisonApprovalSha256": "68efbb548fc5bb38c0ccc547b71f5caab235d131f984fc89e7c731efb4547b3b",
@@ -461,15 +461,15 @@
       "model": "Lag-Informed Regression",
       "predictedClose": 1.98,
       "previousClose": 1.98,
-      "dataAsOf": "2026-12-16",
-      "forecastFor": "2026-12-17",
-      "issuedAt": "2026-12-16T16:02:21.202642+08:00",
+      "dataAsOf": "2026-12-17",
+      "forecastFor": "2026-12-18",
+      "issuedAt": "2026-12-17T16:02:18.193651+08:00",
       "actual": null,
       "error": null,
       "deploymentVersion": "RUN02_OPS_20260908_105811Z",
       "manifestSha256": "9f48dd4c5e2623e3debd8b434a967dbbe4729e26d3bc17374cbcdf3b33284b0a",
       "formalRunId": "FORMAL_CORRECTED_20260828_02",
-      "sourceDataSha256": "274ee689aba068241216eb6f567852a7c523eccdb79f6b71a736340c1b687a53",
+      "sourceDataSha256": "159c9dc056d665bb4e46cbe927a2dc0802447a5aef5315e331eba4c8974827e1",
       "configuration": {
         "alpha": 0.01584893192461114,
         "candidate_features": [
@@ -540,17 +540,17 @@
     "MER": {
       "symbol": "MER",
       "model": "Lag-Informed Regression",
-      "predictedClose": 434.14,
-      "previousClose": 433.0,
-      "dataAsOf": "2026-12-16",
-      "forecastFor": "2026-12-17",
-      "issuedAt": "2026-12-16T16:02:21.202642+08:00",
+      "predictedClose": 429.98,
+      "previousClose": 430.0,
+      "dataAsOf": "2026-12-17",
+      "forecastFor": "2026-12-18",
+      "issuedAt": "2026-12-17T16:02:18.193651+08:00",
       "actual": null,
       "error": null,
       "deploymentVersion": "RUN02_OPS_20260908_105811Z",
       "manifestSha256": "9f48dd4c5e2623e3debd8b434a967dbbe4729e26d3bc17374cbcdf3b33284b0a",
       "formalRunId": "FORMAL_CORRECTED_20260828_02",
-      "sourceDataSha256": "69df4ad34587f77da817a7eddb2ffef93a28159c2e9d61cf1eb3e9c76259874a",
+      "sourceDataSha256": "b8d2a4522943b9a20d1a6d43d0a435384ce40652d8df3a8058407e3e0b7d6700",
       "configuration": {
         "alpha": 0.3981071705534973,
         "candidate_features": [
@@ -608,9 +608,9 @@
       "artifactSha256": "b7a7b1f50b870b9f236c9d05656e2a06e84c92af7628824fe7421fd75c5b8cdf",
       "coverage": "post_promotion_prospective",
       "comparisonForecasts": {
-        "Lag-Informed Regression": 434.14,
-        "ARIMA": 435.97,
-        "LSTM": 435.52
+        "Lag-Informed Regression": 429.98,
+        "ARIMA": 431.62,
+        "LSTM": 430.15
       },
       "comparisonApprovalId": "RUN02_COMPARISON_AUTH_20260910_01",
       "comparisonApprovalSha256": "68efbb548fc5bb38c0ccc547b71f5caab235d131f984fc89e7c731efb4547b3b",
@@ -629,17 +629,17 @@
     "NIKL": {
       "symbol": "NIKL",
       "model": "Lag-Informed Regression",
-      "predictedClose": 3.38,
-      "previousClose": 3.38,
-      "dataAsOf": "2026-12-16",
-      "forecastFor": "2026-12-17",
-      "issuedAt": "2026-12-16T16:02:21.202642+08:00",
+      "predictedClose": 3.41,
+      "previousClose": 3.41,
+      "dataAsOf": "2026-12-17",
+      "forecastFor": "2026-12-18",
+      "issuedAt": "2026-12-17T16:02:18.193651+08:00",
       "actual": null,
       "error": null,
       "deploymentVersion": "RUN02_OPS_20260908_105811Z",
       "manifestSha256": "9f48dd4c5e2623e3debd8b434a967dbbe4729e26d3bc17374cbcdf3b33284b0a",
       "formalRunId": "FORMAL_CORRECTED_20260828_02",
-      "sourceDataSha256": "cf1c2424f969dc2c3fe5dfb503c6da0c60bfda710e7c8dd4bb8a83179db3593f",
+      "sourceDataSha256": "e589522e2bc99b982e77a35d917113368044455942a024a795ac9aa87ce98ed7",
       "configuration": {
         "alpha": 0.025118864315095822,
         "candidate_features": [
@@ -689,9 +689,9 @@
       "artifactSha256": "b2aba624a2ca8c1efeca8440a61ee351e7b35464ea0b21cea79f0b823b78f3aa",
       "coverage": "post_promotion_prospective",
       "comparisonForecasts": {
-        "Lag-Informed Regression": 3.38,
-        "ARIMA": 3.38,
-        "LSTM": 3.38
+        "Lag-Informed Regression": 3.41,
+        "ARIMA": 3.41,
+        "LSTM": 3.41
       },
       "comparisonApprovalId": "RUN02_COMPARISON_AUTH_20260910_01",
       "comparisonApprovalSha256": "68efbb548fc5bb38c0ccc547b71f5caab235d131f984fc89e7c731efb4547b3b",
@@ -710,17 +710,17 @@
     "PGOLD": {
       "symbol": "PGOLD",
       "model": "ARIMA",
-      "predictedClose": 41.72,
-      "previousClose": 41.7,
-      "dataAsOf": "2026-12-16",
-      "forecastFor": "2026-12-17",
-      "issuedAt": "2026-12-16T16:02:21.202642+08:00",
+      "predictedClose": 40.96,
+      "previousClose": 40.9,
+      "dataAsOf": "2026-12-17",
+      "forecastFor": "2026-12-18",
+      "issuedAt": "2026-12-17T16:02:18.193651+08:00",
       "actual": null,
       "error": null,
       "deploymentVersion": "RUN02_OPS_20260908_105811Z",
       "manifestSha256": "9f48dd4c5e2623e3debd8b434a967dbbe4729e26d3bc17374cbcdf3b33284b0a",
       "formalRunId": "FORMAL_CORRECTED_20260828_02",
-      "sourceDataSha256": "e16f1992a0c320e3076a327a0be27907fa1e51caf2765ba60bd610cb5c4a3fd4",
+      "sourceDataSha256": "8da4d7161ececdf1d12e47f45205d4b6e3193df6726a6808ca4134a376e2515a",
       "configuration": {
         "order": [
           1,
@@ -736,9 +736,9 @@
       "artifactSha256": "2d274924835f7ea4075e46345c0674bacbe31c982c31c1121a8c8e71c9e321ae",
       "coverage": "post_promotion_prospective",
       "comparisonForecasts": {
-        "Lag-Informed Regression": 41.7,
-        "ARIMA": 41.72,
-        "LSTM": 41.71
+        "Lag-Informed Regression": 40.9,
+        "ARIMA": 40.96,
+        "LSTM": 40.93
       },
       "comparisonApprovalId": "RUN02_COMPARISON_AUTH_20260910_01",
       "comparisonApprovalSha256": "68efbb548fc5bb38c0ccc547b71f5caab235d131f984fc89e7c731efb4547b3b",
@@ -757,17 +757,17 @@
     "SCC": {
       "symbol": "SCC",
       "model": "ARIMA",
-      "predictedClose": 8.3,
-      "previousClose": 8.3,
-      "dataAsOf": "2026-12-16",
-      "forecastFor": "2026-12-17",
-      "issuedAt": "2026-12-16T16:02:21.202642+08:00",
+      "predictedClose": 8.45,
+      "previousClose": 8.45,
+      "dataAsOf": "2026-12-17",
+      "forecastFor": "2026-12-18",
+      "issuedAt": "2026-12-17T16:02:18.193651+08:00",
       "actual": null,
       "error": null,
       "deploymentVersion": "RUN02_OPS_20260908_105811Z",
       "manifestSha256": "9f48dd4c5e2623e3debd8b434a967dbbe4729e26d3bc17374cbcdf3b33284b0a",
       "formalRunId": "FORMAL_CORRECTED_20260828_02",
-      "sourceDataSha256": "b26d0b112a1bc709e2923ef421eb0b9af678d9d332fd3b483ad0ea17d1944d15",
+      "sourceDataSha256": "4cf4ad243faa65b2a833153af16409f7d4aea5d98cc1a5045cf92739956b42af",
       "configuration": {
         "order": [
           0,
@@ -783,9 +783,9 @@
       "artifactSha256": "3781ba318930f9a03dc4f349dbe0e609b16122d83166d48cc557f22b7e8f5fb3",
       "coverage": "post_promotion_prospective",
       "comparisonForecasts": {
-        "Lag-Informed Regression": 8.3,
-        "ARIMA": 8.3,
-        "LSTM": 8.21
+        "Lag-Informed Regression": 8.45,
+        "ARIMA": 8.45,
+        "LSTM": 8.37
       },
       "comparisonApprovalId": "RUN02_COMPARISON_AUTH_20260910_01",
       "comparisonApprovalSha256": "68efbb548fc5bb38c0ccc547b71f5caab235d131f984fc89e7c731efb4547b3b",
@@ -804,17 +804,17 @@
     "SECB": {
       "symbol": "SECB",
       "model": "ARIMA",
-      "predictedClose": 59.69,
-      "previousClose": 59.7,
-      "dataAsOf": "2026-12-16",
-      "forecastFor": "2026-12-17",
-      "issuedAt": "2026-12-16T16:02:21.202642+08:00",
+      "predictedClose": 59.19,
+      "previousClose": 59.2,
+      "dataAsOf": "2026-12-17",
+      "forecastFor": "2026-12-18",
+      "issuedAt": "2026-12-17T16:02:18.193651+08:00",
       "actual": null,
       "error": null,
       "deploymentVersion": "RUN02_OPS_20260908_105811Z",
       "manifestSha256": "9f48dd4c5e2623e3debd8b434a967dbbe4729e26d3bc17374cbcdf3b33284b0a",
       "formalRunId": "FORMAL_CORRECTED_20260828_02",
-      "sourceDataSha256": "55f63b0b1dc1d57d5f8eafb9aa080e71f5ee3bb7644f6fe9398cb39e4447f13a",
+      "sourceDataSha256": "9cd8b6feff09ea2feb7d29ad9275d8780426aa12532fb9d8d02fdea7356a668e",
       "configuration": {
         "order": [
           1,
@@ -830,9 +830,9 @@
       "artifactSha256": "0c253bae89abd30c64d8c799fe017226a9aebcb2dfaa3b80aca4b8a090942fa5",
       "coverage": "post_promotion_prospective",
       "comparisonForecasts": {
-        "Lag-Informed Regression": 59.63,
-        "ARIMA": 59.69,
-        "LSTM": 59.66
+        "Lag-Informed Regression": 59.13,
+        "ARIMA": 59.19,
+        "LSTM": 59.16
       },
       "comparisonApprovalId": "RUN02_COMPARISON_AUTH_20260910_01",
       "comparisonApprovalSha256": "68efbb548fc5bb38c0ccc547b71f5caab235d131f984fc89e7c731efb4547b3b",
@@ -851,17 +851,17 @@
     "SHLPH": {
       "symbol": "SHLPH",
       "model": "ARIMA",
-      "predictedClose": 6.64,
-      "previousClose": 6.65,
-      "dataAsOf": "2026-12-16",
-      "forecastFor": "2026-12-17",
-      "issuedAt": "2026-12-16T16:02:21.202642+08:00",
+      "predictedClose": 6.57,
+      "previousClose": 6.6,
+      "dataAsOf": "2026-12-17",
+      "forecastFor": "2026-12-18",
+      "issuedAt": "2026-12-17T16:02:18.193651+08:00",
       "actual": null,
       "error": null,
       "deploymentVersion": "RUN02_OPS_20260908_105811Z",
       "manifestSha256": "9f48dd4c5e2623e3debd8b434a967dbbe4729e26d3bc17374cbcdf3b33284b0a",
       "formalRunId": "FORMAL_CORRECTED_20260828_02",
-      "sourceDataSha256": "7ceea2c82b0a75f3bedffdfde01bfe51a8b21a38b009f03992c1f6539451487a",
+      "sourceDataSha256": "6bccef526afbffafdb8fc88cf6388a1c4bf6b7b674f983b1f7f6f1ec5e73ce85",
       "configuration": {
         "order": [
           0,
@@ -877,9 +877,9 @@
       "artifactSha256": "7346ba12ffb15d5438487726d35530e44252cb50ba5e6c3d1ffb3c9980b28279",
       "coverage": "post_promotion_prospective",
       "comparisonForecasts": {
-        "Lag-Informed Regression": 6.64,
-        "ARIMA": 6.64,
-        "LSTM": 6.66
+        "Lag-Informed Regression": 6.59,
+        "ARIMA": 6.57,
+        "LSTM": 6.6
       },
       "comparisonApprovalId": "RUN02_COMPARISON_AUTH_20260910_01",
       "comparisonApprovalSha256": "68efbb548fc5bb38c0ccc547b71f5caab235d131f984fc89e7c731efb4547b3b",
@@ -898,17 +898,17 @@
     "SMPH": {
       "symbol": "SMPH",
       "model": "Lag-Informed Regression",
-      "predictedClose": 16.0,
-      "previousClose": 16.0,
-      "dataAsOf": "2026-12-16",
-      "forecastFor": "2026-12-17",
-      "issuedAt": "2026-12-16T16:02:21.202642+08:00",
+      "predictedClose": 16.15,
+      "previousClose": 16.2,
+      "dataAsOf": "2026-12-17",
+      "forecastFor": "2026-12-18",
+      "issuedAt": "2026-12-17T16:02:18.193651+08:00",
       "actual": null,
       "error": null,
       "deploymentVersion": "RUN02_OPS_20260908_105811Z",
       "manifestSha256": "9f48dd4c5e2623e3debd8b434a967dbbe4729e26d3bc17374cbcdf3b33284b0a",
       "formalRunId": "FORMAL_CORRECTED_20260828_02",
-      "sourceDataSha256": "0d575da73da70e88ec5330b519808e2de646386dfc2042153b07b3d8bc66d301",
+      "sourceDataSha256": "5675e0325a63c7f0e66e8a8469126d7fe4877791902b8918bb807bfba6022fb6",
       "configuration": {
         "alpha": 0.039810717055349734,
         "candidate_features": [
@@ -960,9 +960,9 @@
       "artifactSha256": "cc791c805d667dd832cc33e3e3417f22d23a63257bd24b98f963385c0fecea92",
       "coverage": "post_promotion_prospective",
       "comparisonForecasts": {
-        "Lag-Informed Regression": 16.0,
-        "ARIMA": 16.0,
-        "LSTM": 15.96
+        "Lag-Informed Regression": 16.15,
+        "ARIMA": 16.17,
+        "LSTM": 16.16
       },
       "comparisonApprovalId": "RUN02_COMPARISON_AUTH_20260910_01",
       "comparisonApprovalSha256": "68efbb548fc5bb38c0ccc547b71f5caab235d131f984fc89e7c731efb4547b3b",
@@ -59740,8 +59740,8 @@
       "dataAsOf": "2026-12-16",
       "forecastFor": "2026-12-17",
       "issuedAt": "2026-12-16T16:02:21.202642+08:00",
-      "actual": null,
-      "error": null,
+      "actual": 13.24,
+      "error": 0.09999999999999964,
       "deploymentVersion": "RUN02_OPS_20260908_105811Z",
       "manifestSha256": "9f48dd4c5e2623e3debd8b434a967dbbe4729e26d3bc17374cbcdf3b33284b0a",
       "formalRunId": "FORMAL_CORRECTED_20260828_02",
@@ -59821,8 +59821,8 @@
       "dataAsOf": "2026-12-16",
       "forecastFor": "2026-12-17",
       "issuedAt": "2026-12-16T16:02:21.202642+08:00",
-      "actual": null,
-      "error": null,
+      "actual": 15.94,
+      "error": 0.41999999999999993,
       "deploymentVersion": "RUN02_OPS_20260908_105811Z",
       "manifestSha256": "9f48dd4c5e2623e3debd8b434a967dbbe4729e26d3bc17374cbcdf3b33284b0a",
       "formalRunId": "FORMAL_CORRECTED_20260828_02",
@@ -59908,8 +59908,8 @@
       "dataAsOf": "2026-12-16",
       "forecastFor": "2026-12-17",
       "issuedAt": "2026-12-16T16:02:21.202642+08:00",
-      "actual": null,
-      "error": null,
+      "actual": 97.75,
+      "error": -0.20999999999999375,
       "deploymentVersion": "RUN02_OPS_20260908_105811Z",
       "manifestSha256": "9f48dd4c5e2623e3debd8b434a967dbbe4729e26d3bc17374cbcdf3b33284b0a",
       "formalRunId": "FORMAL_CORRECTED_20260828_02",
@@ -59955,8 +59955,8 @@
       "dataAsOf": "2026-12-16",
       "forecastFor": "2026-12-17",
       "issuedAt": "2026-12-16T16:02:21.202642+08:00",
-      "actual": null,
-      "error": null,
+      "actual": 1192.0,
+      "error": 44.0,
       "deploymentVersion": "RUN02_OPS_20260908_105811Z",
       "manifestSha256": "9f48dd4c5e2623e3debd8b434a967dbbe4729e26d3bc17374cbcdf3b33284b0a",
       "formalRunId": "FORMAL_CORRECTED_20260828_02",
@@ -60002,8 +60002,8 @@
       "dataAsOf": "2026-12-16",
       "forecastFor": "2026-12-17",
       "issuedAt": "2026-12-16T16:02:21.202642+08:00",
-      "actual": null,
-      "error": null,
+      "actual": 785.0,
+      "error": -8.909999999999968,
       "deploymentVersion": "RUN02_OPS_20260908_105811Z",
       "manifestSha256": "9f48dd4c5e2623e3debd8b434a967dbbe4729e26d3bc17374cbcdf3b33284b0a",
       "formalRunId": "FORMAL_CORRECTED_20260828_02",
@@ -60050,8 +60050,8 @@
       "dataAsOf": "2026-12-16",
       "forecastFor": "2026-12-17",
       "issuedAt": "2026-12-16T16:02:21.202642+08:00",
-      "actual": null,
-      "error": null,
+      "actual": 142.0,
+      "error": 0.9699999999999989,
       "deploymentVersion": "RUN02_OPS_20260908_105811Z",
       "manifestSha256": "9f48dd4c5e2623e3debd8b434a967dbbe4729e26d3bc17374cbcdf3b33284b0a",
       "formalRunId": "FORMAL_CORRECTED_20260828_02",
@@ -60137,8 +60137,8 @@
       "dataAsOf": "2026-12-16",
       "forecastFor": "2026-12-17",
       "issuedAt": "2026-12-16T16:02:21.202642+08:00",
-      "actual": null,
-      "error": null,
+      "actual": 61.0,
+      "error": 0.8299999999999983,
       "deploymentVersion": "RUN02_OPS_20260908_105811Z",
       "manifestSha256": "9f48dd4c5e2623e3debd8b434a967dbbe4729e26d3bc17374cbcdf3b33284b0a",
       "formalRunId": "FORMAL_CORRECTED_20260828_02",
@@ -60184,8 +60184,8 @@
       "dataAsOf": "2026-12-16",
       "forecastFor": "2026-12-17",
       "issuedAt": "2026-12-16T16:02:21.202642+08:00",
-      "actual": null,
-      "error": null,
+      "actual": 1.98,
+      "error": 0.0,
       "deploymentVersion": "RUN02_OPS_20260908_105811Z",
       "manifestSha256": "9f48dd4c5e2623e3debd8b434a967dbbe4729e26d3bc17374cbcdf3b33284b0a",
       "formalRunId": "FORMAL_CORRECTED_20260828_02",
@@ -60265,8 +60265,8 @@
       "dataAsOf": "2026-12-16",
       "forecastFor": "2026-12-17",
       "issuedAt": "2026-12-16T16:02:21.202642+08:00",
-      "actual": null,
-      "error": null,
+      "actual": 430.0,
+      "error": 4.139999999999986,
       "deploymentVersion": "RUN02_OPS_20260908_105811Z",
       "manifestSha256": "9f48dd4c5e2623e3debd8b434a967dbbe4729e26d3bc17374cbcdf3b33284b0a",
       "formalRunId": "FORMAL_CORRECTED_20260828_02",
@@ -60354,8 +60354,8 @@
       "dataAsOf": "2026-12-16",
       "forecastFor": "2026-12-17",
       "issuedAt": "2026-12-16T16:02:21.202642+08:00",
-      "actual": null,
-      "error": null,
+      "actual": 3.41,
+      "error": -0.03000000000000025,
       "deploymentVersion": "RUN02_OPS_20260908_105811Z",
       "manifestSha256": "9f48dd4c5e2623e3debd8b434a967dbbe4729e26d3bc17374cbcdf3b33284b0a",
       "formalRunId": "FORMAL_CORRECTED_20260828_02",
@@ -60435,8 +60435,8 @@
       "dataAsOf": "2026-12-16",
       "forecastFor": "2026-12-17",
       "issuedAt": "2026-12-16T16:02:21.202642+08:00",
-      "actual": null,
-      "error": null,
+      "actual": 40.9,
+      "error": 0.8200000000000003,
       "deploymentVersion": "RUN02_OPS_20260908_105811Z",
       "manifestSha256": "9f48dd4c5e2623e3debd8b434a967dbbe4729e26d3bc17374cbcdf3b33284b0a",
       "formalRunId": "FORMAL_CORRECTED_20260828_02",
@@ -60482,8 +60482,8 @@
       "dataAsOf": "2026-12-16",
       "forecastFor": "2026-12-17",
       "issuedAt": "2026-12-16T16:02:21.202642+08:00",
-      "actual": null,
-      "error": null,
+      "actual": 8.45,
+      "error": -0.14999999999999858,
       "deploymentVersion": "RUN02_OPS_20260908_105811Z",
       "manifestSha256": "9f48dd4c5e2623e3debd8b434a967dbbe4729e26d3bc17374cbcdf3b33284b0a",
       "formalRunId": "FORMAL_CORRECTED_20260828_02",
@@ -60529,8 +60529,8 @@
       "dataAsOf": "2026-12-16",
       "forecastFor": "2026-12-17",
       "issuedAt": "2026-12-16T16:02:21.202642+08:00",
-      "actual": null,
-      "error": null,
+      "actual": 59.2,
+      "error": 0.4899999999999949,
       "deploymentVersion": "RUN02_OPS_20260908_105811Z",
       "manifestSha256": "9f48dd4c5e2623e3debd8b434a967dbbe4729e26d3bc17374cbcdf3b33284b0a",
       "formalRunId": "FORMAL_CORRECTED_20260828_02",
@@ -60576,8 +60576,8 @@
       "dataAsOf": "2026-12-16",
       "forecastFor": "2026-12-17",
       "issuedAt": "2026-12-16T16:02:21.202642+08:00",
-      "actual": null,
-      "error": null,
+      "actual": 6.6,
+      "error": 0.040000000000000036,
       "deploymentVersion": "RUN02_OPS_20260908_105811Z",
       "manifestSha256": "9f48dd4c5e2623e3debd8b434a967dbbe4729e26d3bc17374cbcdf3b33284b0a",
       "formalRunId": "FORMAL_CORRECTED_20260828_02",
@@ -60623,8 +60623,8 @@
       "dataAsOf": "2026-12-16",
       "forecastFor": "2026-12-17",
       "issuedAt": "2026-12-16T16:02:21.202642+08:00",
-      "actual": null,
-      "error": null,
+      "actual": 16.2,
+      "error": -0.1999999999999993,
       "deploymentVersion": "RUN02_OPS_20260908_105811Z",
       "manifestSha256": "9f48dd4c5e2623e3debd8b434a967dbbe4729e26d3bc17374cbcdf3b33284b0a",
       "formalRunId": "FORMAL_CORRECTED_20260828_02",
@@ -60683,6 +60683,972 @@
         "Lag-Informed Regression": 16.0,
         "ARIMA": 16.0,
         "LSTM": 15.96
+      },
+      "comparisonApprovalId": "RUN02_COMPARISON_AUTH_20260910_01",
+      "comparisonApprovalSha256": "68efbb548fc5bb38c0ccc547b71f5caab235d131f984fc89e7c731efb4547b3b",
+      "comparisonManifestSha256": "ccc03428b302db82642970ae7ca1dd31cc30eaeed6d0b643d19fc489759a2377",
+      "comparisonArtifactSha256": {
+        "Lag-Informed Regression": "cc791c805d667dd832cc33e3e3417f22d23a63257bd24b98f963385c0fecea92",
+        "ARIMA": "3df67de7033a0f274ee013312a69e40c685844862985b6e022f911c956ad3567",
+        "LSTM": "5d41bc750c5c5390d5d7cbba25036c1581f780baa53b9dcc38772a86e335049e"
+      },
+      "comparisonConfigurationSha256": {
+        "Lag-Informed Regression": "42cbd66f0200b1f7a19efcf67eea11a3d93de6121ad8f32427a00c0e1ddc4f39",
+        "ARIMA": "d510740c5db02c5b0aa98702bebef708407feb421067bc8c3c54be756821a19a",
+        "LSTM": "5ef6f6f58fdd9f028d2f2e5c6cf92fce41a8fc2bc7f2f35e9d3005b6629a83a5"
+      }
+    },
+    {
+      "symbol": "ALI",
+      "model": "Lag-Informed Regression",
+      "predictedClose": 13.22,
+      "previousClose": 13.24,
+      "dataAsOf": "2026-12-17",
+      "forecastFor": "2026-12-18",
+      "issuedAt": "2026-12-17T16:02:18.193651+08:00",
+      "actual": null,
+      "error": null,
+      "deploymentVersion": "RUN02_OPS_20260908_105811Z",
+      "manifestSha256": "9f48dd4c5e2623e3debd8b434a967dbbe4729e26d3bc17374cbcdf3b33284b0a",
+      "formalRunId": "FORMAL_CORRECTED_20260828_02",
+      "sourceDataSha256": "1c5dda28c94b1536b2ab376c03b4972f808ef611bf9676ebb14993ff2de695e4",
+      "configuration": {
+        "alpha": 0.1,
+        "candidate_features": [
+          "lag_1",
+          "lag_2",
+          "lag_3",
+          "lag_5",
+          "ma_5",
+          "ma_10",
+          "volume_ma_5",
+          "ema_10",
+          "ema_20",
+          "rsi_14",
+          "macd",
+          "macd_signal",
+          "bb_upper",
+          "bb_lower",
+          "daily_return",
+          "rolling_volatility",
+          "hl_range_pct",
+          "oc_return_pct",
+          "ema_gap_pct",
+          "macd_pct",
+          "bb_width_pct",
+          "bb_percent_b",
+          "return_lag_5",
+          "return_mean_5",
+          "return_mean_10",
+          "return_mean_20",
+          "return_vol_5",
+          "return_vol_10",
+          "return_vol_20",
+          "log_volume",
+          "volume_mean_10",
+          "volume_mean_20"
+        ],
+        "pacf_selected_lags": [
+          5
+        ],
+        "max_iter": 50000,
+        "tol": 0.001,
+        "seed": 42,
+        "target": "next_close_delta",
+        "scaler": "StandardScaler"
+      },
+      "configurationSha256": "fcef3c66a6c1b1691b97557f6f40542a3d58d54fda7cbce626c2369b290fb783",
+      "artifactSha256": "b47b9f54dffe7acb1f033058585061829be5638b76d26bca1af60e7e81981fc5",
+      "coverage": "post_promotion_prospective",
+      "comparisonForecasts": {
+        "Lag-Informed Regression": 13.22,
+        "ARIMA": 13.22,
+        "LSTM": 13.15
+      },
+      "comparisonApprovalId": "RUN02_COMPARISON_AUTH_20260910_01",
+      "comparisonApprovalSha256": "68efbb548fc5bb38c0ccc547b71f5caab235d131f984fc89e7c731efb4547b3b",
+      "comparisonManifestSha256": "ccc03428b302db82642970ae7ca1dd31cc30eaeed6d0b643d19fc489759a2377",
+      "comparisonArtifactSha256": {
+        "Lag-Informed Regression": "b47b9f54dffe7acb1f033058585061829be5638b76d26bca1af60e7e81981fc5",
+        "ARIMA": "e50c128c01fe882d3dd2fa5dbf798faba61c9ccec3c0ea4d9aba8588679a0d2c",
+        "LSTM": "dd74057354dd579469fbf8245e6a17b7a86600df13de42b2451f69aabd6eddd9"
+      },
+      "comparisonConfigurationSha256": {
+        "Lag-Informed Regression": "fcef3c66a6c1b1691b97557f6f40542a3d58d54fda7cbce626c2369b290fb783",
+        "ARIMA": "8e694f8f6ccede1e2770bb5198b96e970237b3d5af244746e35e8572b3ee2ea6",
+        "LSTM": "8da55efc268cb9385c224e1419c6f1087ccc137904abc81b1b7b771951538b6f"
+      }
+    },
+    {
+      "symbol": "APX",
+      "model": "Lag-Informed Regression",
+      "predictedClose": 15.96,
+      "previousClose": 15.94,
+      "dataAsOf": "2026-12-17",
+      "forecastFor": "2026-12-18",
+      "issuedAt": "2026-12-17T16:02:18.193651+08:00",
+      "actual": null,
+      "error": null,
+      "deploymentVersion": "RUN02_OPS_20260908_105811Z",
+      "manifestSha256": "9f48dd4c5e2623e3debd8b434a967dbbe4729e26d3bc17374cbcdf3b33284b0a",
+      "formalRunId": "FORMAL_CORRECTED_20260828_02",
+      "sourceDataSha256": "2c82aa5289f7e286bd97875d20a6f56683efcfb3fd01b224c12e8088bb7de825",
+      "configuration": {
+        "alpha": 0.01,
+        "candidate_features": [
+          "lag_1",
+          "lag_2",
+          "lag_3",
+          "lag_5",
+          "ma_5",
+          "ma_10",
+          "volume_ma_5",
+          "ema_10",
+          "ema_20",
+          "rsi_14",
+          "macd",
+          "macd_signal",
+          "bb_upper",
+          "bb_lower",
+          "daily_return",
+          "rolling_volatility",
+          "hl_range_pct",
+          "oc_return_pct",
+          "ema_gap_pct",
+          "macd_pct",
+          "bb_width_pct",
+          "bb_percent_b",
+          "return_lag_1",
+          "return_lag_4",
+          "return_lag_6",
+          "return_lag_16",
+          "return_mean_5",
+          "return_mean_10",
+          "return_mean_20",
+          "return_vol_5",
+          "return_vol_10",
+          "return_vol_20",
+          "log_volume",
+          "volume_mean_10",
+          "volume_mean_20"
+        ],
+        "pacf_selected_lags": [
+          1,
+          4,
+          6,
+          16
+        ],
+        "max_iter": 50000,
+        "tol": 0.001,
+        "seed": 42,
+        "target": "next_close_delta",
+        "scaler": "StandardScaler"
+      },
+      "configurationSha256": "a6134dbc9c09a66e51afe68a3b84c188a42fd4f8578a7467e4b0abfc1ee89940",
+      "artifactSha256": "3ca4ada9bc234518672391f6e2a740d0be0414c0b984e4f67d7d4f42050bd459",
+      "coverage": "post_promotion_prospective",
+      "comparisonForecasts": {
+        "Lag-Informed Regression": 15.96,
+        "ARIMA": 15.94,
+        "LSTM": 15.94
+      },
+      "comparisonApprovalId": "RUN02_COMPARISON_AUTH_20260910_01",
+      "comparisonApprovalSha256": "68efbb548fc5bb38c0ccc547b71f5caab235d131f984fc89e7c731efb4547b3b",
+      "comparisonManifestSha256": "ccc03428b302db82642970ae7ca1dd31cc30eaeed6d0b643d19fc489759a2377",
+      "comparisonArtifactSha256": {
+        "Lag-Informed Regression": "3ca4ada9bc234518672391f6e2a740d0be0414c0b984e4f67d7d4f42050bd459",
+        "ARIMA": "b5457a772eee374ed0bbd64a428f6d17736492e3b42e7de92edca34b36f96c76",
+        "LSTM": "af8b223f0a4423775c4e6531cfb7ebcd6ff2800fcffe8c1f1d731035e1a72f7d"
+      },
+      "comparisonConfigurationSha256": {
+        "Lag-Informed Regression": "a6134dbc9c09a66e51afe68a3b84c188a42fd4f8578a7467e4b0abfc1ee89940",
+        "ARIMA": "a70ffa9a70b00c37f6dc2803d77bf535db680224e479af925053649e60f46300",
+        "LSTM": "e3f69a30cb7274af1146929aa031ab493e383bf9684ac2820035b7e3b335dee1"
+      }
+    },
+    {
+      "symbol": "BPI",
+      "model": "ARIMA",
+      "predictedClose": 97.73,
+      "previousClose": 97.75,
+      "dataAsOf": "2026-12-17",
+      "forecastFor": "2026-12-18",
+      "issuedAt": "2026-12-17T16:02:18.193651+08:00",
+      "actual": null,
+      "error": null,
+      "deploymentVersion": "RUN02_OPS_20260908_105811Z",
+      "manifestSha256": "9f48dd4c5e2623e3debd8b434a967dbbe4729e26d3bc17374cbcdf3b33284b0a",
+      "formalRunId": "FORMAL_CORRECTED_20260828_02",
+      "sourceDataSha256": "8814b83519eaa733686ec16c9ddfb07df5ed8279caace45d780b141203d8e088",
+      "configuration": {
+        "order": [
+          1,
+          1,
+          1
+        ],
+        "trend": "n",
+        "method": "statespace",
+        "maxiter": 2000,
+        "target": "Close"
+      },
+      "configurationSha256": "026fe051e7cd437d59028c543ee43703b732e9ca6b1e97842e170a0a7a30afae",
+      "artifactSha256": "a40aee64054f431a981b8364b065183b24653e64f50243cd5a46c646cd363196",
+      "coverage": "post_promotion_prospective",
+      "comparisonForecasts": {
+        "Lag-Informed Regression": 97.75,
+        "ARIMA": 97.73,
+        "LSTM": 97.69
+      },
+      "comparisonApprovalId": "RUN02_COMPARISON_AUTH_20260910_01",
+      "comparisonApprovalSha256": "68efbb548fc5bb38c0ccc547b71f5caab235d131f984fc89e7c731efb4547b3b",
+      "comparisonManifestSha256": "ccc03428b302db82642970ae7ca1dd31cc30eaeed6d0b643d19fc489759a2377",
+      "comparisonArtifactSha256": {
+        "Lag-Informed Regression": "3c36f8842ba609503b7adef3ca55e9ea321467b9d6623db1d9164e6f427d791e",
+        "ARIMA": "a40aee64054f431a981b8364b065183b24653e64f50243cd5a46c646cd363196",
+        "LSTM": "c067b476913b037bfb776e78a9d101a750008867111bd2e199f188fdc0de617c"
+      },
+      "comparisonConfigurationSha256": {
+        "Lag-Informed Regression": "acc0c9f08836d219a0734d7cca962de5d3e5b1dc9bcda9e0288b0ca1eae63d0b",
+        "ARIMA": "026fe051e7cd437d59028c543ee43703b732e9ca6b1e97842e170a0a7a30afae",
+        "LSTM": "e3f69a30cb7274af1146929aa031ab493e383bf9684ac2820035b7e3b335dee1"
+      }
+    },
+    {
+      "symbol": "GLO",
+      "model": "ARIMA",
+      "predictedClose": 1192.0,
+      "previousClose": 1192.0,
+      "dataAsOf": "2026-12-17",
+      "forecastFor": "2026-12-18",
+      "issuedAt": "2026-12-17T16:02:18.193651+08:00",
+      "actual": null,
+      "error": null,
+      "deploymentVersion": "RUN02_OPS_20260908_105811Z",
+      "manifestSha256": "9f48dd4c5e2623e3debd8b434a967dbbe4729e26d3bc17374cbcdf3b33284b0a",
+      "formalRunId": "FORMAL_CORRECTED_20260828_02",
+      "sourceDataSha256": "99affd73e9448462d021ad0c34e300824f804277064e271c342c0ea9567998d3",
+      "configuration": {
+        "order": [
+          0,
+          1,
+          0
+        ],
+        "trend": "n",
+        "method": "statespace",
+        "maxiter": 2000,
+        "target": "Close"
+      },
+      "configurationSha256": "683650fe40d1ec06923a32e1421bf3eac4575ddc2b1cec26f58277e2e9a26edb",
+      "artifactSha256": "f9a123b0eef5169a4271d8a1ac68e754fe440b8f099d7ccbbc4d4bd55c5d4d94",
+      "coverage": "post_promotion_prospective",
+      "comparisonForecasts": {
+        "Lag-Informed Regression": 1191.83,
+        "ARIMA": 1192.0,
+        "LSTM": 1191.88
+      },
+      "comparisonApprovalId": "RUN02_COMPARISON_AUTH_20260910_01",
+      "comparisonApprovalSha256": "68efbb548fc5bb38c0ccc547b71f5caab235d131f984fc89e7c731efb4547b3b",
+      "comparisonManifestSha256": "ccc03428b302db82642970ae7ca1dd31cc30eaeed6d0b643d19fc489759a2377",
+      "comparisonArtifactSha256": {
+        "Lag-Informed Regression": "f1fe8ec57edad3391d59d5d2f9a584c1fb03e54a5ee6969b0d276bae5b91da10",
+        "ARIMA": "f9a123b0eef5169a4271d8a1ac68e754fe440b8f099d7ccbbc4d4bd55c5d4d94",
+        "LSTM": "d16bd0ce078d90ab9c7bc756f460e459407fc540a1a8894eb9c302f3502b5900"
+      },
+      "comparisonConfigurationSha256": {
+        "Lag-Informed Regression": "ec2850a484a16e676361d29fee0dc933d2f4c28fc063947cbf6a3c1295097fd1",
+        "ARIMA": "683650fe40d1ec06923a32e1421bf3eac4575ddc2b1cec26f58277e2e9a26edb",
+        "LSTM": "5ed36f00c96308afd7299d7caf84a50dc03ff49a632bc00d58ffe62c2b32b283"
+      }
+    },
+    {
+      "symbol": "ICT",
+      "model": "LSTM",
+      "predictedClose": 784.89,
+      "previousClose": 785.0,
+      "dataAsOf": "2026-12-17",
+      "forecastFor": "2026-12-18",
+      "issuedAt": "2026-12-17T16:02:18.193651+08:00",
+      "actual": null,
+      "error": null,
+      "deploymentVersion": "RUN02_OPS_20260908_105811Z",
+      "manifestSha256": "9f48dd4c5e2623e3debd8b434a967dbbe4729e26d3bc17374cbcdf3b33284b0a",
+      "formalRunId": "FORMAL_CORRECTED_20260828_02",
+      "sourceDataSha256": "0410ee620a9fe49d385c00723eb2953998c435cef71fb70c242cccdff89e11be",
+      "configuration": {
+        "lookback": 30,
+        "hidden_size": 25,
+        "learning_rate": 0.001,
+        "batch_size": 16,
+        "fixed_epochs": 47,
+        "seed": 42,
+        "input_design": "univariate_close_delta",
+        "scaler": "MinMaxScaler",
+        "optimizer": "Adam",
+        "loss": "MSELoss"
+      },
+      "configurationSha256": "b5b9a40fe70a4338e7d0171f5561b12de0e3c406228fb4731cb0d84b0c69e24a",
+      "artifactSha256": "14b4c3b77665ba0af753f0807f6128622dbdc7341de7c596e7fb20e2d4b6c10d",
+      "coverage": "post_promotion_prospective",
+      "comparisonForecasts": {
+        "Lag-Informed Regression": 784.59,
+        "ARIMA": 786.56,
+        "LSTM": 784.89
+      },
+      "comparisonApprovalId": "RUN02_COMPARISON_AUTH_20260910_01",
+      "comparisonApprovalSha256": "68efbb548fc5bb38c0ccc547b71f5caab235d131f984fc89e7c731efb4547b3b",
+      "comparisonManifestSha256": "ccc03428b302db82642970ae7ca1dd31cc30eaeed6d0b643d19fc489759a2377",
+      "comparisonArtifactSha256": {
+        "Lag-Informed Regression": "06e17978b62d596268e8aa305ae72cbc1b033e8b43819e5f075bd7803ed9397f",
+        "ARIMA": "c4504da78d8d3d1cb3101d64629d5d3baba2585516e4e7dbfdb9aee4f61d0c82",
+        "LSTM": "14b4c3b77665ba0af753f0807f6128622dbdc7341de7c596e7fb20e2d4b6c10d"
+      },
+      "comparisonConfigurationSha256": {
+        "Lag-Informed Regression": "41f5778e148750e0354e53a460182cd4b6f71a233507b13d1a71d661a5087945",
+        "ARIMA": "8ddf2b051d8ff00d43092060394c2e8ea9addb1c9695b6ba6136503370f0534f",
+        "LSTM": "b5b9a40fe70a4338e7d0171f5561b12de0e3c406228fb4731cb0d84b0c69e24a"
+      }
+    },
+    {
+      "symbol": "JFC",
+      "model": "Lag-Informed Regression",
+      "predictedClose": 141.97,
+      "previousClose": 142.0,
+      "dataAsOf": "2026-12-17",
+      "forecastFor": "2026-12-18",
+      "issuedAt": "2026-12-17T16:02:18.193651+08:00",
+      "actual": null,
+      "error": null,
+      "deploymentVersion": "RUN02_OPS_20260908_105811Z",
+      "manifestSha256": "9f48dd4c5e2623e3debd8b434a967dbbe4729e26d3bc17374cbcdf3b33284b0a",
+      "formalRunId": "FORMAL_CORRECTED_20260828_02",
+      "sourceDataSha256": "9662e33e3c63b63b0ee93baaea157311ce62d57fd2a962d44558ccad63c171dc",
+      "configuration": {
+        "alpha": 1.584893192461114,
+        "candidate_features": [
+          "lag_1",
+          "lag_2",
+          "lag_3",
+          "lag_5",
+          "ma_5",
+          "ma_10",
+          "volume_ma_5",
+          "ema_10",
+          "ema_20",
+          "rsi_14",
+          "macd",
+          "macd_signal",
+          "bb_upper",
+          "bb_lower",
+          "daily_return",
+          "rolling_volatility",
+          "hl_range_pct",
+          "oc_return_pct",
+          "ema_gap_pct",
+          "macd_pct",
+          "bb_width_pct",
+          "bb_percent_b",
+          "return_lag_4",
+          "return_lag_9",
+          "return_lag_16",
+          "return_lag_20",
+          "return_mean_5",
+          "return_mean_10",
+          "return_mean_20",
+          "return_vol_5",
+          "return_vol_10",
+          "return_vol_20",
+          "log_volume",
+          "volume_mean_10",
+          "volume_mean_20"
+        ],
+        "pacf_selected_lags": [
+          4,
+          9,
+          16,
+          20
+        ],
+        "max_iter": 50000,
+        "tol": 0.001,
+        "seed": 42,
+        "target": "next_close_delta",
+        "scaler": "StandardScaler"
+      },
+      "configurationSha256": "f0dc948185c9936c3143ad2e6faea62155a5f44553f591f7809789bc62997c9e",
+      "artifactSha256": "298a8492fff526969096db846585f2ab7a1e6edcf5251ad2ca6d5da6509f43a7",
+      "coverage": "post_promotion_prospective",
+      "comparisonForecasts": {
+        "Lag-Informed Regression": 141.97,
+        "ARIMA": 142.42,
+        "LSTM": 141.57
+      },
+      "comparisonApprovalId": "RUN02_COMPARISON_AUTH_20260910_01",
+      "comparisonApprovalSha256": "68efbb548fc5bb38c0ccc547b71f5caab235d131f984fc89e7c731efb4547b3b",
+      "comparisonManifestSha256": "ccc03428b302db82642970ae7ca1dd31cc30eaeed6d0b643d19fc489759a2377",
+      "comparisonArtifactSha256": {
+        "Lag-Informed Regression": "298a8492fff526969096db846585f2ab7a1e6edcf5251ad2ca6d5da6509f43a7",
+        "ARIMA": "ff8e30d27e89c7b28512ff63055702790e4fb6b4c9247f36590f5ecaa797011f",
+        "LSTM": "b9968ab8e4a452ee881bb88ebfdc3131ce82e113e6144416a00cf7554c88c436"
+      },
+      "comparisonConfigurationSha256": {
+        "Lag-Informed Regression": "f0dc948185c9936c3143ad2e6faea62155a5f44553f591f7809789bc62997c9e",
+        "ARIMA": "27fcc1690857d66913591c9b4ce86856ee3869bf7d97f331caa3c5da9757f227",
+        "LSTM": "40e24b020b530a4725d91cf66ebaf4e05c79ce34c8267419d0caf56ff4b2c5e2"
+      }
+    },
+    {
+      "symbol": "MBT",
+      "model": "ARIMA",
+      "predictedClose": 61.14,
+      "previousClose": 61.0,
+      "dataAsOf": "2026-12-17",
+      "forecastFor": "2026-12-18",
+      "issuedAt": "2026-12-17T16:02:18.193651+08:00",
+      "actual": null,
+      "error": null,
+      "deploymentVersion": "RUN02_OPS_20260908_105811Z",
+      "manifestSha256": "9f48dd4c5e2623e3debd8b434a967dbbe4729e26d3bc17374cbcdf3b33284b0a",
+      "formalRunId": "FORMAL_CORRECTED_20260828_02",
+      "sourceDataSha256": "773af0438a624faca8f3e154251c191f769647abfa16df42df00f8c806658828",
+      "configuration": {
+        "order": [
+          2,
+          1,
+          0
+        ],
+        "trend": "n",
+        "method": "statespace",
+        "maxiter": 2000,
+        "target": "Close"
+      },
+      "configurationSha256": "3601aa41367e8bd350acb12e255045e93ff7bf331ddf347db21103787ec77304",
+      "artifactSha256": "173d3496c62e676e489f2453c1e1d3ee5828c0e92b286538053dd4703ade3f7e",
+      "coverage": "post_promotion_prospective",
+      "comparisonForecasts": {
+        "Lag-Informed Regression": 61.12,
+        "ARIMA": 61.14,
+        "LSTM": 61.08
+      },
+      "comparisonApprovalId": "RUN02_COMPARISON_AUTH_20260910_01",
+      "comparisonApprovalSha256": "68efbb548fc5bb38c0ccc547b71f5caab235d131f984fc89e7c731efb4547b3b",
+      "comparisonManifestSha256": "ccc03428b302db82642970ae7ca1dd31cc30eaeed6d0b643d19fc489759a2377",
+      "comparisonArtifactSha256": {
+        "Lag-Informed Regression": "dfa81c1550757f9b7579f9e8b17c33e1d684e022417314bd352a1f6ce619e60e",
+        "ARIMA": "173d3496c62e676e489f2453c1e1d3ee5828c0e92b286538053dd4703ade3f7e",
+        "LSTM": "86e819886f164af66ef104718b5823d4455a81a91bc5c4f484a846a27c6db13c"
+      },
+      "comparisonConfigurationSha256": {
+        "Lag-Informed Regression": "fcb5e3b63e3446c99cdd2280549ac323a570b34f53e6d96ab2017b05a19e2e79",
+        "ARIMA": "3601aa41367e8bd350acb12e255045e93ff7bf331ddf347db21103787ec77304",
+        "LSTM": "5ed36f00c96308afd7299d7caf84a50dc03ff49a632bc00d58ffe62c2b32b283"
+      }
+    },
+    {
+      "symbol": "MEG",
+      "model": "Lag-Informed Regression",
+      "predictedClose": 1.98,
+      "previousClose": 1.98,
+      "dataAsOf": "2026-12-17",
+      "forecastFor": "2026-12-18",
+      "issuedAt": "2026-12-17T16:02:18.193651+08:00",
+      "actual": null,
+      "error": null,
+      "deploymentVersion": "RUN02_OPS_20260908_105811Z",
+      "manifestSha256": "9f48dd4c5e2623e3debd8b434a967dbbe4729e26d3bc17374cbcdf3b33284b0a",
+      "formalRunId": "FORMAL_CORRECTED_20260828_02",
+      "sourceDataSha256": "159c9dc056d665bb4e46cbe927a2dc0802447a5aef5315e331eba4c8974827e1",
+      "configuration": {
+        "alpha": 0.01584893192461114,
+        "candidate_features": [
+          "lag_1",
+          "lag_2",
+          "lag_3",
+          "lag_5",
+          "ma_5",
+          "ma_10",
+          "volume_ma_5",
+          "ema_10",
+          "ema_20",
+          "rsi_14",
+          "macd",
+          "macd_signal",
+          "bb_upper",
+          "bb_lower",
+          "daily_return",
+          "rolling_volatility",
+          "hl_range_pct",
+          "oc_return_pct",
+          "ema_gap_pct",
+          "macd_pct",
+          "bb_width_pct",
+          "bb_percent_b",
+          "return_lag_1",
+          "return_mean_5",
+          "return_mean_10",
+          "return_mean_20",
+          "return_vol_5",
+          "return_vol_10",
+          "return_vol_20",
+          "log_volume",
+          "volume_mean_10",
+          "volume_mean_20"
+        ],
+        "pacf_selected_lags": [
+          1
+        ],
+        "max_iter": 50000,
+        "tol": 0.001,
+        "seed": 42,
+        "target": "next_close_delta",
+        "scaler": "StandardScaler"
+      },
+      "configurationSha256": "023a5c80e256e770cb70e2edd1dfc3722193a087320e2e2575f9c52f7f3f25ba",
+      "artifactSha256": "b8654bc1f4eeadf772e9664988a286f7bc2ca256558ded4999d3a63a2c5e605d",
+      "coverage": "post_promotion_prospective",
+      "comparisonForecasts": {
+        "Lag-Informed Regression": 1.98,
+        "ARIMA": 1.98,
+        "LSTM": 1.98
+      },
+      "comparisonApprovalId": "RUN02_COMPARISON_AUTH_20260910_01",
+      "comparisonApprovalSha256": "68efbb548fc5bb38c0ccc547b71f5caab235d131f984fc89e7c731efb4547b3b",
+      "comparisonManifestSha256": "ccc03428b302db82642970ae7ca1dd31cc30eaeed6d0b643d19fc489759a2377",
+      "comparisonArtifactSha256": {
+        "Lag-Informed Regression": "b8654bc1f4eeadf772e9664988a286f7bc2ca256558ded4999d3a63a2c5e605d",
+        "ARIMA": "5cb22851b49fa62e287cb85456571a586ea96501ab452b99d60a24b076b4d077",
+        "LSTM": "ac7a244578d1a9926398437c2ed5704b4d2262462a78ec8f42ce8add7dddacbb"
+      },
+      "comparisonConfigurationSha256": {
+        "Lag-Informed Regression": "023a5c80e256e770cb70e2edd1dfc3722193a087320e2e2575f9c52f7f3f25ba",
+        "ARIMA": "8e694f8f6ccede1e2770bb5198b96e970237b3d5af244746e35e8572b3ee2ea6",
+        "LSTM": "a39203868eda1d34e312ce761efb6c3a7e1dd5944ac62e672a512697a8535f9c"
+      }
+    },
+    {
+      "symbol": "MER",
+      "model": "Lag-Informed Regression",
+      "predictedClose": 429.98,
+      "previousClose": 430.0,
+      "dataAsOf": "2026-12-17",
+      "forecastFor": "2026-12-18",
+      "issuedAt": "2026-12-17T16:02:18.193651+08:00",
+      "actual": null,
+      "error": null,
+      "deploymentVersion": "RUN02_OPS_20260908_105811Z",
+      "manifestSha256": "9f48dd4c5e2623e3debd8b434a967dbbe4729e26d3bc17374cbcdf3b33284b0a",
+      "formalRunId": "FORMAL_CORRECTED_20260828_02",
+      "sourceDataSha256": "b8d2a4522943b9a20d1a6d43d0a435384ce40652d8df3a8058407e3e0b7d6700",
+      "configuration": {
+        "alpha": 0.3981071705534973,
+        "candidate_features": [
+          "lag_1",
+          "lag_2",
+          "lag_3",
+          "lag_5",
+          "ma_5",
+          "ma_10",
+          "volume_ma_5",
+          "ema_10",
+          "ema_20",
+          "rsi_14",
+          "macd",
+          "macd_signal",
+          "bb_upper",
+          "bb_lower",
+          "daily_return",
+          "rolling_volatility",
+          "hl_range_pct",
+          "oc_return_pct",
+          "ema_gap_pct",
+          "macd_pct",
+          "bb_width_pct",
+          "bb_percent_b",
+          "return_lag_1",
+          "return_lag_2",
+          "return_lag_8",
+          "return_lag_9",
+          "return_lag_11",
+          "return_mean_5",
+          "return_mean_10",
+          "return_mean_20",
+          "return_vol_5",
+          "return_vol_10",
+          "return_vol_20",
+          "log_volume",
+          "volume_mean_10",
+          "volume_mean_20"
+        ],
+        "pacf_selected_lags": [
+          1,
+          2,
+          8,
+          9,
+          11
+        ],
+        "max_iter": 50000,
+        "tol": 0.001,
+        "seed": 42,
+        "target": "next_close_delta",
+        "scaler": "StandardScaler"
+      },
+      "configurationSha256": "1ce46c0b20ce5cc6f46ad4a27c6438c516fbdfe2498f1d0d12f830258a9b3a94",
+      "artifactSha256": "b7a7b1f50b870b9f236c9d05656e2a06e84c92af7628824fe7421fd75c5b8cdf",
+      "coverage": "post_promotion_prospective",
+      "comparisonForecasts": {
+        "Lag-Informed Regression": 429.98,
+        "ARIMA": 431.62,
+        "LSTM": 430.15
+      },
+      "comparisonApprovalId": "RUN02_COMPARISON_AUTH_20260910_01",
+      "comparisonApprovalSha256": "68efbb548fc5bb38c0ccc547b71f5caab235d131f984fc89e7c731efb4547b3b",
+      "comparisonManifestSha256": "ccc03428b302db82642970ae7ca1dd31cc30eaeed6d0b643d19fc489759a2377",
+      "comparisonArtifactSha256": {
+        "Lag-Informed Regression": "b7a7b1f50b870b9f236c9d05656e2a06e84c92af7628824fe7421fd75c5b8cdf",
+        "ARIMA": "2095172c6aa1731d702fb69c8bef98a6c44f943f02f23db92578ea1d6a133486",
+        "LSTM": "f7c535f1fedcc27a8a14f9ed48f6a98d62fc6094e1affba10ae632823b75b3fe"
+      },
+      "comparisonConfigurationSha256": {
+        "Lag-Informed Regression": "1ce46c0b20ce5cc6f46ad4a27c6438c516fbdfe2498f1d0d12f830258a9b3a94",
+        "ARIMA": "0fbe46f715778c8ef65a59cb28155d93eb9151d012aaa46159e69724770c40e7",
+        "LSTM": "096a632067ce6299964dd622561c205eddf1dbe3e4b5f88c9a1eae95c0137739"
+      }
+    },
+    {
+      "symbol": "NIKL",
+      "model": "Lag-Informed Regression",
+      "predictedClose": 3.41,
+      "previousClose": 3.41,
+      "dataAsOf": "2026-12-17",
+      "forecastFor": "2026-12-18",
+      "issuedAt": "2026-12-17T16:02:18.193651+08:00",
+      "actual": null,
+      "error": null,
+      "deploymentVersion": "RUN02_OPS_20260908_105811Z",
+      "manifestSha256": "9f48dd4c5e2623e3debd8b434a967dbbe4729e26d3bc17374cbcdf3b33284b0a",
+      "formalRunId": "FORMAL_CORRECTED_20260828_02",
+      "sourceDataSha256": "e589522e2bc99b982e77a35d917113368044455942a024a795ac9aa87ce98ed7",
+      "configuration": {
+        "alpha": 0.025118864315095822,
+        "candidate_features": [
+          "lag_1",
+          "lag_2",
+          "lag_3",
+          "lag_5",
+          "ma_5",
+          "ma_10",
+          "volume_ma_5",
+          "ema_10",
+          "ema_20",
+          "rsi_14",
+          "macd",
+          "macd_signal",
+          "bb_upper",
+          "bb_lower",
+          "daily_return",
+          "rolling_volatility",
+          "hl_range_pct",
+          "oc_return_pct",
+          "ema_gap_pct",
+          "macd_pct",
+          "bb_width_pct",
+          "bb_percent_b",
+          "return_lag_13",
+          "return_mean_5",
+          "return_mean_10",
+          "return_mean_20",
+          "return_vol_5",
+          "return_vol_10",
+          "return_vol_20",
+          "log_volume",
+          "volume_mean_10",
+          "volume_mean_20"
+        ],
+        "pacf_selected_lags": [
+          13
+        ],
+        "max_iter": 50000,
+        "tol": 0.001,
+        "seed": 42,
+        "target": "next_close_delta",
+        "scaler": "StandardScaler"
+      },
+      "configurationSha256": "5f81972a113683046b8676f65cd9153fedb70afd252dc68b5dc93a10f57c6b85",
+      "artifactSha256": "b2aba624a2ca8c1efeca8440a61ee351e7b35464ea0b21cea79f0b823b78f3aa",
+      "coverage": "post_promotion_prospective",
+      "comparisonForecasts": {
+        "Lag-Informed Regression": 3.41,
+        "ARIMA": 3.41,
+        "LSTM": 3.41
+      },
+      "comparisonApprovalId": "RUN02_COMPARISON_AUTH_20260910_01",
+      "comparisonApprovalSha256": "68efbb548fc5bb38c0ccc547b71f5caab235d131f984fc89e7c731efb4547b3b",
+      "comparisonManifestSha256": "ccc03428b302db82642970ae7ca1dd31cc30eaeed6d0b643d19fc489759a2377",
+      "comparisonArtifactSha256": {
+        "Lag-Informed Regression": "b2aba624a2ca8c1efeca8440a61ee351e7b35464ea0b21cea79f0b823b78f3aa",
+        "ARIMA": "3f78b5d8089c1e67cf49a96b62f9ea8babd32767f9fed08c5af2f997c3d13b9e",
+        "LSTM": "4faef4241e8eb508950cdc463b05673eddd150ac85f7e179daef7fe5ebd29b88"
+      },
+      "comparisonConfigurationSha256": {
+        "Lag-Informed Regression": "5f81972a113683046b8676f65cd9153fedb70afd252dc68b5dc93a10f57c6b85",
+        "ARIMA": "d424f1db212ca60d9d6b2dd2d6925e7090b5693dcf61f43b8e1cc6a9e6573c4f",
+        "LSTM": "a39203868eda1d34e312ce761efb6c3a7e1dd5944ac62e672a512697a8535f9c"
+      }
+    },
+    {
+      "symbol": "PGOLD",
+      "model": "ARIMA",
+      "predictedClose": 40.96,
+      "previousClose": 40.9,
+      "dataAsOf": "2026-12-17",
+      "forecastFor": "2026-12-18",
+      "issuedAt": "2026-12-17T16:02:18.193651+08:00",
+      "actual": null,
+      "error": null,
+      "deploymentVersion": "RUN02_OPS_20260908_105811Z",
+      "manifestSha256": "9f48dd4c5e2623e3debd8b434a967dbbe4729e26d3bc17374cbcdf3b33284b0a",
+      "formalRunId": "FORMAL_CORRECTED_20260828_02",
+      "sourceDataSha256": "8da4d7161ececdf1d12e47f45205d4b6e3193df6726a6808ca4134a376e2515a",
+      "configuration": {
+        "order": [
+          1,
+          1,
+          0
+        ],
+        "trend": "n",
+        "method": "statespace",
+        "maxiter": 2000,
+        "target": "Close"
+      },
+      "configurationSha256": "2f850ba4e450a46c356aec6c3e011c17a0eda8324db8d68a06f67f97bd1f76a1",
+      "artifactSha256": "2d274924835f7ea4075e46345c0674bacbe31c982c31c1121a8c8e71c9e321ae",
+      "coverage": "post_promotion_prospective",
+      "comparisonForecasts": {
+        "Lag-Informed Regression": 40.9,
+        "ARIMA": 40.96,
+        "LSTM": 40.93
+      },
+      "comparisonApprovalId": "RUN02_COMPARISON_AUTH_20260910_01",
+      "comparisonApprovalSha256": "68efbb548fc5bb38c0ccc547b71f5caab235d131f984fc89e7c731efb4547b3b",
+      "comparisonManifestSha256": "ccc03428b302db82642970ae7ca1dd31cc30eaeed6d0b643d19fc489759a2377",
+      "comparisonArtifactSha256": {
+        "Lag-Informed Regression": "ff3b9a79a2eeef8468addf40f8b1e1d454df6a914977481343a6cacac7f7f42d",
+        "ARIMA": "2d274924835f7ea4075e46345c0674bacbe31c982c31c1121a8c8e71c9e321ae",
+        "LSTM": "784123f99bac0c731f3dc8669d5f526947749606d14e5e09b97d69da4233966d"
+      },
+      "comparisonConfigurationSha256": {
+        "Lag-Informed Regression": "a44b9d0f9e62a5d1613e149c474604ec9148b0a5a637e7ccd344f3d888a03ae9",
+        "ARIMA": "2f850ba4e450a46c356aec6c3e011c17a0eda8324db8d68a06f67f97bd1f76a1",
+        "LSTM": "c2028720d32c3852fa697d497341c85d7150d9af7bda401e72d6b51a2e723182"
+      }
+    },
+    {
+      "symbol": "SCC",
+      "model": "ARIMA",
+      "predictedClose": 8.45,
+      "previousClose": 8.45,
+      "dataAsOf": "2026-12-17",
+      "forecastFor": "2026-12-18",
+      "issuedAt": "2026-12-17T16:02:18.193651+08:00",
+      "actual": null,
+      "error": null,
+      "deploymentVersion": "RUN02_OPS_20260908_105811Z",
+      "manifestSha256": "9f48dd4c5e2623e3debd8b434a967dbbe4729e26d3bc17374cbcdf3b33284b0a",
+      "formalRunId": "FORMAL_CORRECTED_20260828_02",
+      "sourceDataSha256": "4cf4ad243faa65b2a833153af16409f7d4aea5d98cc1a5045cf92739956b42af",
+      "configuration": {
+        "order": [
+          0,
+          1,
+          0
+        ],
+        "trend": "n",
+        "method": "statespace",
+        "maxiter": 2000,
+        "target": "Close"
+      },
+      "configurationSha256": "683650fe40d1ec06923a32e1421bf3eac4575ddc2b1cec26f58277e2e9a26edb",
+      "artifactSha256": "3781ba318930f9a03dc4f349dbe0e609b16122d83166d48cc557f22b7e8f5fb3",
+      "coverage": "post_promotion_prospective",
+      "comparisonForecasts": {
+        "Lag-Informed Regression": 8.45,
+        "ARIMA": 8.45,
+        "LSTM": 8.37
+      },
+      "comparisonApprovalId": "RUN02_COMPARISON_AUTH_20260910_01",
+      "comparisonApprovalSha256": "68efbb548fc5bb38c0ccc547b71f5caab235d131f984fc89e7c731efb4547b3b",
+      "comparisonManifestSha256": "ccc03428b302db82642970ae7ca1dd31cc30eaeed6d0b643d19fc489759a2377",
+      "comparisonArtifactSha256": {
+        "Lag-Informed Regression": "601f99a501e9cd95a4c5a2ea91062ddeabe0237d79b339623b0e874b4550125b",
+        "ARIMA": "3781ba318930f9a03dc4f349dbe0e609b16122d83166d48cc557f22b7e8f5fb3",
+        "LSTM": "4bc001abde74a560036406292ebbc066b7683995ee87927b68eeb336e4146f27"
+      },
+      "comparisonConfigurationSha256": {
+        "Lag-Informed Regression": "042191ead18c85733f2163771cebcb01f476e58dbcfe6cd052f74c83c4d25bf2",
+        "ARIMA": "683650fe40d1ec06923a32e1421bf3eac4575ddc2b1cec26f58277e2e9a26edb",
+        "LSTM": "8ece0c2c1d99a37cf82e1dd23a8ff18273201d89aba149e95cdc31194b140e51"
+      }
+    },
+    {
+      "symbol": "SECB",
+      "model": "ARIMA",
+      "predictedClose": 59.19,
+      "previousClose": 59.2,
+      "dataAsOf": "2026-12-17",
+      "forecastFor": "2026-12-18",
+      "issuedAt": "2026-12-17T16:02:18.193651+08:00",
+      "actual": null,
+      "error": null,
+      "deploymentVersion": "RUN02_OPS_20260908_105811Z",
+      "manifestSha256": "9f48dd4c5e2623e3debd8b434a967dbbe4729e26d3bc17374cbcdf3b33284b0a",
+      "formalRunId": "FORMAL_CORRECTED_20260828_02",
+      "sourceDataSha256": "9cd8b6feff09ea2feb7d29ad9275d8780426aa12532fb9d8d02fdea7356a668e",
+      "configuration": {
+        "order": [
+          1,
+          0,
+          0
+        ],
+        "trend": "n",
+        "method": "statespace",
+        "maxiter": 2000,
+        "target": "Close"
+      },
+      "configurationSha256": "32a261614074fdae97eeea4129761d645f3adad9496aff3f79f9c94e07f4ad0b",
+      "artifactSha256": "0c253bae89abd30c64d8c799fe017226a9aebcb2dfaa3b80aca4b8a090942fa5",
+      "coverage": "post_promotion_prospective",
+      "comparisonForecasts": {
+        "Lag-Informed Regression": 59.13,
+        "ARIMA": 59.19,
+        "LSTM": 59.16
+      },
+      "comparisonApprovalId": "RUN02_COMPARISON_AUTH_20260910_01",
+      "comparisonApprovalSha256": "68efbb548fc5bb38c0ccc547b71f5caab235d131f984fc89e7c731efb4547b3b",
+      "comparisonManifestSha256": "ccc03428b302db82642970ae7ca1dd31cc30eaeed6d0b643d19fc489759a2377",
+      "comparisonArtifactSha256": {
+        "Lag-Informed Regression": "0470206094aeb4f1cfd440e206d7219777cce14a14acb9d053afcacb5274dcd1",
+        "ARIMA": "0c253bae89abd30c64d8c799fe017226a9aebcb2dfaa3b80aca4b8a090942fa5",
+        "LSTM": "f871cfb2f85f62670d38f443a5d3c2f5b632c3776180a3297c350cefddf90b7c"
+      },
+      "comparisonConfigurationSha256": {
+        "Lag-Informed Regression": "09d1466529f11b016c3a4e1ccb3908e5abba0be211280965c0b72378adf2633e",
+        "ARIMA": "32a261614074fdae97eeea4129761d645f3adad9496aff3f79f9c94e07f4ad0b",
+        "LSTM": "a39203868eda1d34e312ce761efb6c3a7e1dd5944ac62e672a512697a8535f9c"
+      }
+    },
+    {
+      "symbol": "SHLPH",
+      "model": "ARIMA",
+      "predictedClose": 6.57,
+      "previousClose": 6.6,
+      "dataAsOf": "2026-12-17",
+      "forecastFor": "2026-12-18",
+      "issuedAt": "2026-12-17T16:02:18.193651+08:00",
+      "actual": null,
+      "error": null,
+      "deploymentVersion": "RUN02_OPS_20260908_105811Z",
+      "manifestSha256": "9f48dd4c5e2623e3debd8b434a967dbbe4729e26d3bc17374cbcdf3b33284b0a",
+      "formalRunId": "FORMAL_CORRECTED_20260828_02",
+      "sourceDataSha256": "6bccef526afbffafdb8fc88cf6388a1c4bf6b7b674f983b1f7f6f1ec5e73ce85",
+      "configuration": {
+        "order": [
+          0,
+          1,
+          3
+        ],
+        "trend": "t",
+        "method": "statespace",
+        "maxiter": 2000,
+        "target": "Close"
+      },
+      "configurationSha256": "6a003806732db247b9825cd1989abae894061ea232c29d6d5950add1443db773",
+      "artifactSha256": "7346ba12ffb15d5438487726d35530e44252cb50ba5e6c3d1ffb3c9980b28279",
+      "coverage": "post_promotion_prospective",
+      "comparisonForecasts": {
+        "Lag-Informed Regression": 6.59,
+        "ARIMA": 6.57,
+        "LSTM": 6.6
+      },
+      "comparisonApprovalId": "RUN02_COMPARISON_AUTH_20260910_01",
+      "comparisonApprovalSha256": "68efbb548fc5bb38c0ccc547b71f5caab235d131f984fc89e7c731efb4547b3b",
+      "comparisonManifestSha256": "ccc03428b302db82642970ae7ca1dd31cc30eaeed6d0b643d19fc489759a2377",
+      "comparisonArtifactSha256": {
+        "Lag-Informed Regression": "79adec7789f69b0efcb45e6ccadc3438fc167afa83f9fb8db1e4a26c664bf664",
+        "ARIMA": "7346ba12ffb15d5438487726d35530e44252cb50ba5e6c3d1ffb3c9980b28279",
+        "LSTM": "1778b722a281ba270dbd398e1034ca25da01ec4eb256c240b85955faae5d30dc"
+      },
+      "comparisonConfigurationSha256": {
+        "Lag-Informed Regression": "73b77a13ee6314c8646b72cec49ce2473845b2a6ef048c6b0b5a96459e52e1f6",
+        "ARIMA": "6a003806732db247b9825cd1989abae894061ea232c29d6d5950add1443db773",
+        "LSTM": "8da55efc268cb9385c224e1419c6f1087ccc137904abc81b1b7b771951538b6f"
+      }
+    },
+    {
+      "symbol": "SMPH",
+      "model": "Lag-Informed Regression",
+      "predictedClose": 16.15,
+      "previousClose": 16.2,
+      "dataAsOf": "2026-12-17",
+      "forecastFor": "2026-12-18",
+      "issuedAt": "2026-12-17T16:02:18.193651+08:00",
+      "actual": null,
+      "error": null,
+      "deploymentVersion": "RUN02_OPS_20260908_105811Z",
+      "manifestSha256": "9f48dd4c5e2623e3debd8b434a967dbbe4729e26d3bc17374cbcdf3b33284b0a",
+      "formalRunId": "FORMAL_CORRECTED_20260828_02",
+      "sourceDataSha256": "5675e0325a63c7f0e66e8a8469126d7fe4877791902b8918bb807bfba6022fb6",
+      "configuration": {
+        "alpha": 0.039810717055349734,
+        "candidate_features": [
+          "lag_1",
+          "lag_2",
+          "lag_3",
+          "lag_5",
+          "ma_5",
+          "ma_10",
+          "volume_ma_5",
+          "ema_10",
+          "ema_20",
+          "rsi_14",
+          "macd",
+          "macd_signal",
+          "bb_upper",
+          "bb_lower",
+          "daily_return",
+          "rolling_volatility",
+          "hl_range_pct",
+          "oc_return_pct",
+          "ema_gap_pct",
+          "macd_pct",
+          "bb_width_pct",
+          "bb_percent_b",
+          "return_lag_1",
+          "return_lag_2",
+          "return_mean_5",
+          "return_mean_10",
+          "return_mean_20",
+          "return_vol_5",
+          "return_vol_10",
+          "return_vol_20",
+          "log_volume",
+          "volume_mean_10",
+          "volume_mean_20"
+        ],
+        "pacf_selected_lags": [
+          1,
+          2
+        ],
+        "max_iter": 50000,
+        "tol": 0.001,
+        "seed": 42,
+        "target": "next_close_delta",
+        "scaler": "StandardScaler"
+      },
+      "configurationSha256": "42cbd66f0200b1f7a19efcf67eea11a3d93de6121ad8f32427a00c0e1ddc4f39",
+      "artifactSha256": "cc791c805d667dd832cc33e3e3417f22d23a63257bd24b98f963385c0fecea92",
+      "coverage": "post_promotion_prospective",
+      "comparisonForecasts": {
+        "Lag-Informed Regression": 16.15,
+        "ARIMA": 16.17,
+        "LSTM": 16.16
       },
       "comparisonApprovalId": "RUN02_COMPARISON_AUTH_20260910_01",
       "comparisonApprovalSha256": "68efbb548fc5bb38c0ccc547b71f5caab235d131f984fc89e7c731efb4547b3b",
@@ -74276,6 +75242,14 @@
         "low": 13.24,
         "close": 13.36,
         "volume": 30148260
+      },
+      {
+        "date": "2026-12-17",
+        "open": 13.36,
+        "high": 13.4,
+        "low": 13.06,
+        "close": 13.24,
+        "volume": 55450548
       }
     ],
     "APX": [
@@ -87854,6 +88828,14 @@
         "low": 16.32,
         "close": 16.34,
         "volume": 15102680
+      },
+      {
+        "date": "2026-12-17",
+        "open": 16.34,
+        "high": 16.34,
+        "low": 15.86,
+        "close": 15.94,
+        "volume": 34119214
       }
     ],
     "BPI": [
@@ -101432,6 +102414,14 @@
         "low": 96.55,
         "close": 97.5,
         "volume": 99960885
+      },
+      {
+        "date": "2026-12-17",
+        "open": 97.5,
+        "high": 98.35,
+        "low": 97.15,
+        "close": 97.75,
+        "volume": 48433978
       }
     ],
     "GLO": [
@@ -115010,6 +116000,14 @@
         "low": 1215.0,
         "close": 1236.0,
         "volume": 25939065
+      },
+      {
+        "date": "2026-12-17",
+        "open": 1236.0,
+        "high": 1236.0,
+        "low": 1192.0,
+        "close": 1192.0,
+        "volume": 72868140
       }
     ],
     "ICT": [
@@ -128588,6 +129586,14 @@
         "low": 771.0,
         "close": 771.0,
         "volume": 1810041325
+      },
+      {
+        "date": "2026-12-17",
+        "open": 779.0,
+        "high": 785.0,
+        "low": 764.5,
+        "close": 785.0,
+        "volume": 6343292675
       }
     ],
     "JFC": [
@@ -142166,6 +143172,14 @@
         "low": 142.7,
         "close": 143.0,
         "volume": 41342412
+      },
+      {
+        "date": "2026-12-17",
+        "open": 143.0,
+        "high": 144.5,
+        "low": 141.5,
+        "close": 142.0,
+        "volume": 44541929
       }
     ],
     "MBT": [
@@ -155744,6 +156758,14 @@
         "low": 61.6,
         "close": 61.8,
         "volume": 98048920
+      },
+      {
+        "date": "2026-12-17",
+        "open": 62.1,
+        "high": 62.45,
+        "low": 61.0,
+        "close": 61.0,
+        "volume": 105899510
       }
     ],
     "MEG": [
@@ -169322,6 +170344,14 @@
         "low": 1.98,
         "close": 1.98,
         "volume": 7998470
+      },
+      {
+        "date": "2026-12-17",
+        "open": 1.98,
+        "high": 1.99,
+        "low": 1.95,
+        "close": 1.98,
+        "volume": 11704550
       }
     ],
     "MER": [
@@ -182900,6 +183930,14 @@
         "low": 433.0,
         "close": 433.0,
         "volume": 339679620
+      },
+      {
+        "date": "2026-12-17",
+        "open": 437.0,
+        "high": 446.0,
+        "low": 430.0,
+        "close": 430.0,
+        "volume": 359456260
       }
     ],
     "NIKL": [
@@ -196478,6 +197516,14 @@
         "low": 3.34,
         "close": 3.38,
         "volume": 1374740
+      },
+      {
+        "date": "2026-12-17",
+        "open": 3.42,
+        "high": 3.42,
+        "low": 3.39,
+        "close": 3.41,
+        "volume": 841390
       }
     ],
     "PGOLD": [
@@ -210056,6 +211102,14 @@
         "low": 41.05,
         "close": 41.7,
         "volume": 74975730
+      },
+      {
+        "date": "2026-12-17",
+        "open": 41.7,
+        "high": 41.7,
+        "low": 40.85,
+        "close": 40.9,
+        "volume": 55149190
       }
     ],
     "SCC": [
@@ -223634,6 +224688,14 @@
         "low": 8.29,
         "close": 8.3,
         "volume": 30002228
+      },
+      {
+        "date": "2026-12-17",
+        "open": 8.31,
+        "high": 8.65,
+        "low": 8.31,
+        "close": 8.45,
+        "volume": 7192524
       }
     ],
     "SECB": [
@@ -237212,6 +238274,14 @@
         "low": 59.5,
         "close": 59.7,
         "volume": 1171837
+      },
+      {
+        "date": "2026-12-17",
+        "open": 59.7,
+        "high": 59.95,
+        "low": 58.9,
+        "close": 59.2,
+        "volume": 8730671
       }
     ],
     "SHLPH": [
@@ -250790,6 +251860,14 @@
         "low": 6.51,
         "close": 6.65,
         "volume": 1867570
+      },
+      {
+        "date": "2026-12-17",
+        "open": 6.65,
+        "high": 6.83,
+        "low": 6.6,
+        "close": 6.6,
+        "volume": 1949720
       }
     ],
     "SMPH": [
@@ -264368,6 +265446,14 @@
         "low": 15.84,
         "close": 16.0,
         "volume": 61931326
+      },
+      {
+        "date": "2026-12-17",
+        "open": 16.0,
+        "high": 16.3,
+        "low": 16.0,
+        "close": 16.2,
+        "volume": 46946658
       }
     ]
   },
