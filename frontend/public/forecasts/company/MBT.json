@@ -2,10 +2,10 @@
   "symbol": "MBT",
   "name": "Metropolitan Bank & Trust Co.",
   "sector": "Financials",
-  "previousClose": 61.0,
+  "previousClose": 62.3,
   "predictedClose": 65.86,
-  "pesoChange": 4.86,
-  "pctChange": 7.97,
+  "pesoChange": 3.56,
+  "pctChange": 5.71,
   "direction": "bullish",
   "model": "ARIMA",
   "confidence": 86.2,
@@ -13691,6 +13691,14 @@
       "low": 61.0,
       "close": 61.0,
       "volume": 105899510
+    },
+    {
+      "date": "2026-12-18",
+      "open": 61.0,
+      "high": 62.3,
+      "low": 61.0,
+      "close": 62.3,
+      "volume": 235990927
     }
   ],
   "backtestDates": [
