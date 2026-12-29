@@ -2,10 +2,10 @@
   "symbol": "JFC",
   "name": "Jollibee Foods Corporation",
   "sector": "Industrial",
-  "previousClose": 150.0,
+  "previousClose": 149.7,
   "predictedClose": 150.97,
-  "pesoChange": 0.97,
-  "pctChange": 0.65,
+  "pesoChange": 1.27,
+  "pctChange": 0.85,
   "direction": "bullish",
   "model": "Lag-Informed Regression",
   "confidence": 98.3,
@@ -13723,6 +13723,14 @@
       "low": 144.2,
       "close": 150.0,
       "volume": 120452719
+    },
+    {
+      "date": "2026-12-29",
+      "open": 149.5,
+      "high": 149.7,
+      "low": 147.2,
+      "close": 149.7,
+      "volume": 54816239
     }
   ],
   "backtestDates": [

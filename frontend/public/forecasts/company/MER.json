@@ -2,10 +2,10 @@
   "symbol": "MER",
   "name": "Manila Electric Company",
   "sector": "Industrial",
-  "previousClose": 448.0,
+  "previousClose": 448.2,
   "predictedClose": 478.51,
-  "pesoChange": 30.51,
-  "pctChange": 6.81,
+  "pesoChange": 30.31,
+  "pctChange": 6.76,
   "direction": "bullish",
   "model": "Lag-Informed Regression",
   "confidence": 93.8,
@@ -13723,6 +13723,14 @@
       "low": 437.0,
       "close": 448.0,
       "volume": 190899046
+    },
+    {
+      "date": "2026-12-29",
+      "open": 448.0,
+      "high": 455.0,
+      "low": 443.8,
+      "close": 448.2,
+      "volume": 260711434
     }
   ],
   "backtestDates": [
